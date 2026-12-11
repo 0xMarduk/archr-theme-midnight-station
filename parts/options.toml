@@ -9,7 +9,7 @@ choices.midday = { name = { en = "Midday (light)", pt_BR = "Midday (claro)", es 
 
 [options.fonte]
 # v12: Poppins (padrão) em 3 pesos para textos pequenos; títulos mantêm o SemiBold. Alternativas bem diferentes: Exo 2, Fredoka, Barlow Condensed.
-name = { en = "Font", pt_BR = "Fonte", es = "Fuente", ru = "Шрифт" }
+name = { en = "Theme font", pt_BR = "Fonte do tema", es = "Fuente del tema", ru = "Шрифт темы" }
 default = "poppins"
 order = ["poppins", "poppins-medio", "poppins-forte", "exo2", "fredoka", "barlow", "oxygen"]
 choices.poppins = { name = { en = "Poppins (default)", pt_BR = "Poppins (padrão)", es = "Poppins (predeterminada)", ru = "Poppins (по умолчанию)" } }
