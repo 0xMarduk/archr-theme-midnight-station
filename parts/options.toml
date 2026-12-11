@@ -1,0 +1,137 @@
+[options.paleta]
+# o subset "paleta" do tema original
+name = { en = "Color palette", pt_BR = "Paleta de cores", es = "Paleta de colores", ru = "Цветовая палитра" }
+default = "midnight"
+order = ["midnight", "midday"]
+choices.midnight = { name = { en = "Midnight (default)", pt_BR = "Midnight (padrão)", es = "Midnight (predeterminada)", ru = "Midnight (по умолчанию)" } }
+
+choices.midday = { name = { en = "Midday (light)", pt_BR = "Midday (claro)", es = "Midday (clara)", ru = "Midday (светлая)" }, vars = { logoTopo = "_inc/logo/topo-claro.png", anelCor = "#FFFFFFFF", infoSistema = "#15171FFF", texto = "#15171FFF", systemcarousel_item_image_0 = "_inc/sistemas/cartoes-claro/${system}.png", systemcarousel_item_image_1 = "system.logo", veuJogos = "#D4D2E3A6", e-topo-filete_opacity = 0.12157, e-topo-filete_tint = "#15171FFF", acento = "#5B4BFFFF", divisor = "#15171F30", mudo = "#4C5068FF", textoSuave = "#3A3E52FF", e-system-logo_src = "_inc/sistemas/logos-claro/${system}.png", e-faixa_opacity = 0.94118, e-faixa_tint = "#F0E4D4FF", gamelist_color = "#3A3E52FF", selecao = "#5B4BFFE8", md-name_color = "#15171FFF", estrela = "#D99A00FF", md-genre_color = "#3A3E52FF", e-ficha-painel_opacity = 0.92941, e-ficha-painel_tint = "#F0E4D4FF", veuShot = "#D4D2E359", placa = "#E2D4C0EE", gradePainel_op = 0.97, gradeBorda_op = 0.12157, vFaixa = "#F3ECE4D9", vCartao = "_inc/v21/cartao-dia.png", placaNome = "#96C2F080", faixaSis = "#96C2F080", infoFaixa = "#15171FFF", posFaixa = "#15171FFF", vLogoDir = "logos-claro", vPainel = "_inc/v21/painel-dia.png" }, with = { cortexto = { ciano = { gamelist_color = "#BFE9F7FF", md-genre_color = "#DFF7FFFF", md-name_color = "#DFF7FFFF" }, branco = { gamelist_color = "#E6E8F0FF", md-genre_color = "#FFFFFFFF", md-name_color = "#FFFFFFFF" }, creme = { gamelist_color = "#EFE2C8FF", md-genre_color = "#FFF3DCFF", md-name_color = "#FFF3DCFF" } } } }
+
+[options.fonte]
+# v12: Poppins (padrão) em 3 pesos para textos pequenos; títulos mantêm o SemiBold. Alternativas bem diferentes: Exo 2, Fredoka, Barlow Condensed.
+name = { en = "Font", pt_BR = "Fonte", es = "Fuente", ru = "Шрифт" }
+default = "poppins"
+order = ["poppins", "poppins-medio", "poppins-forte", "exo2", "fredoka", "barlow", "oxygen"]
+choices.poppins = { name = { en = "Poppins (default)", pt_BR = "Poppins (padrão)", es = "Poppins (predeterminada)", ru = "Poppins (по умолчанию)" } }
+
+choices.poppins-medio = { name = { en = "Poppins bolder (Medium)", pt_BR = "Poppins mais forte (Medium)", es = "Poppins más gruesa (Medium)", ru = "Poppins плотнее (Medium)" }, vars = { fonteSemi = "_inc/fontes/Poppins-SemiBold.ttf", fonteRegular = "_inc/fontes/Poppins-Medium.ttf", e-system-name_src = "_inc/sistemas/titulos/${system}.png", fonteMedia = "_inc/fontes/Poppins-SemiBold.ttf" } }
+
+choices.poppins-forte = { name = { en = "Poppins bold (SemiBold)", pt_BR = "Poppins forte (SemiBold)", es = "Poppins gruesa (SemiBold)", ru = "Poppins жирный (SemiBold)" }, vars = { fonteSemi = "_inc/fontes/Poppins-SemiBold.ttf", fonteRegular = "_inc/fontes/Poppins-SemiBold.ttf", e-system-name_src = "_inc/sistemas/titulos/${system}.png", fonteMedia = "_inc/fontes/Poppins-SemiBold.ttf" } }
+
+choices.exo2 = { name = { en = "Exo 2 (techno)", pt_BR = "Exo 2 (tecnológica)", es = "Exo 2 (tecnológica)", ru = "Exo 2 (техно)" }, vars = { fonteSemi = "_inc/fontes/Exo2-SemiBold.ttf", fonteRegular = "_inc/fontes/Exo2-Regular.ttf", e-system-name_src = "_inc/sistemas/titulos-exo2/${system}.png", fonteMedia = "_inc/fontes/Exo2-Medium.ttf" } }
+
+choices.fredoka = { name = { en = "Fredoka (rounded)", pt_BR = "Fredoka (arredondada)", es = "Fredoka (redondeada)", ru = "Fredoka (округлый)" }, vars = { fonteSemi = "_inc/fontes/Fredoka-SemiBold.ttf", fonteRegular = "_inc/fontes/Fredoka-Regular.ttf", e-system-name_src = "_inc/sistemas/titulos-fredoka/${system}.png", fonteMedia = "_inc/fontes/Fredoka-Medium.ttf" } }
+
+choices.barlow = { name = { en = "Barlow Condensed (condensed)", pt_BR = "Barlow Condensed (condensada)", es = "Barlow Condensed (condensada)", ru = "Barlow Condensed (узкий)" }, vars = { fonteSemi = "_inc/fontes/BarlowCondensed-SemiBold.ttf", fonteRegular = "_inc/fontes/BarlowCondensed-Regular.ttf", e-system-name_src = "_inc/sistemas/titulos-barlow/${system}.png", fonteMedia = "_inc/fontes/BarlowCondensed-Medium.ttf" } }
+
+choices.oxygen = { name = { en = "Oxygen (original)", pt_BR = "Oxygen (original)", es = "Oxygen (original)", ru = "Oxygen (оригинальный)" }, vars = { fonteSemi = "_inc/fontes/Oxygen-Bold.ttf", fonteRegular = "_inc/fontes/Oxygen-Regular.ttf", e-system-name_src = "_inc/sistemas/titulos-oxygen/${system}.png", fonteMedia = "_inc/fontes/Oxygen-Regular.ttf" } }
+
+[options.fundosis]
+# o subset "fundosis" do tema original
+name = { en = "Screen background", pt_BR = "Fundo das telas", es = "Fondo de las pantallas", ru = "Фон экранов" }
+default = "sistema"
+order = ["sistema", "unico", "video"]
+choices.sistema = { name = { en = "Art for each system (default)", pt_BR = "Arte de cada sistema (padrão)", es = "Arte de cada sistema (predeterminado)", ru = "Арт каждой системы (по умолчанию)" } }
+
+choices.unico = { name = { en = "Single wallpaper", pt_BR = "Papel de parede único", es = "Fondo de pantalla único", ru = "Единые обои" }, vars = { e-fundo_src_0 = "_inc/fundos-desfocados/_unico.jpg" } }
+
+choices.video = { name = { en = "Background video (heavy)", pt_BR = "Vídeo de fundo (pesado)", es = "Vídeo de fondo (pesado)", ru = "Видеофон (тяжёлый)" }, vars = { bg-image_opacity = 0.0 } }
+
+[options.efeitos]
+# v18: "Linhas de TV" e "Efeitos" juntas numa opção só (o Launcher aceita no máximo 12 opções).
+name = { en = "Effects", pt_BR = "Efeitos", es = "Efectos", ru = "Эффекты" }
+default = "tudo"
+order = ["tudo", "brilho", "linhas", "nenhum"]
+choices.tudo = { name = { en = "Neon sweep + TV lines (default)", pt_BR = "Brilho no neon + linhas de TV (padrão)", es = "Brillo de neón + líneas de TV (predeterminado)", ru = "Блик неона + линии ТВ (по умолчанию)" }, vars = { efeito_op = 1.0, e-scan_opacity = 1.0 } }
+choices.brilho = { name = { en = "Neon sweep only", pt_BR = "Só brilho no neon", es = "Solo brillo de neón", ru = "Только блик неона" }, vars = { efeito_op = 1.0, e-scan_opacity = 0.0 } }
+choices.linhas = { name = { en = "TV lines only", pt_BR = "Só linhas de TV", es = "Solo líneas de TV", ru = "Только линии ТВ" }, vars = { efeito_op = 0.0, e-scan_opacity = 1.0 } }
+choices.nenhum = { name = { en = "Off", pt_BR = "Desligados", es = "Desactivados", ru = "Выкл." }, vars = { efeito_op = 0.0, e-scan_opacity = 0.0 } }
+
+[options.grade]
+# v18: tamanho da grade de capas (visualização Grade). "Tela cheia" esconde a ficha de baixo.
+name = { en = "Cover grid", pt_BR = "Grade de capas", es = "Cuadrícula de portadas", ru = "Сетка обложек" }
+default = "4x2"
+order = ["4x2", "3x2", "5x2", "3x1", "4x3", "5x3", "6x3", "4x3-cheia", "5x3-cheia", "6x4-cheia"]
+choices.4x2 = { name = { en = "4 x 2 (default)", pt_BR = "4 x 2 (padrão)", es = "4 x 2 (predeterminado)", ru = "4 x 2 (по умолчанию)" } }
+choices.3x2 = { name = { en = "3 x 2 large covers", pt_BR = "3 x 2 capas grandes", es = "3 x 2 portadas grandes", ru = "3 x 2 крупные обложки" }, vars = { gradeCols = 3, gradeRows = 2 } }
+choices.5x2 = { name = { en = "5 x 2", pt_BR = "5 x 2", es = "5 x 2", ru = "5 x 2" }, vars = { gradeCols = 5, gradeRows = 2 } }
+choices.3x1 = { name = { en = "3 x 1 huge covers", pt_BR = "3 x 1 capas enormes", es = "3 x 1 portadas enormes", ru = "3 x 1 огромные обложки" }, vars = { gradeCols = 3, gradeRows = 1 } }
+choices.4x3 = { name = { en = "4 x 3", pt_BR = "4 x 3", es = "4 x 3", ru = "4 x 3" }, vars = { gradeCols = 4, gradeRows = 3 } }
+choices.5x3 = { name = { en = "5 x 3", pt_BR = "5 x 3", es = "5 x 3", ru = "5 x 3" }, vars = { gradeCols = 5, gradeRows = 3 } }
+choices.6x3 = { name = { en = "6 x 3 small covers", pt_BR = "6 x 3 capas pequenas", es = "6 x 3 portadas pequeñas", ru = "6 x 3 мелкие обложки" }, vars = { gradeCols = 6, gradeRows = 3 } }
+choices.4x3-cheia = { name = { en = "4 x 3 full screen (no info)", pt_BR = "4 x 3 tela cheia (sem ficha)", es = "4 x 3 pantalla completa (sin ficha)", ru = "4 x 3 во весь экран (без инфо)" }, vars = { gradeCols = 4, gradeRows = 3, gradeH = 0.8, gradeFicha_op = 0.0, gradePainel_op = 0.0, gradeBorda_op = 0.0 }, with = { paleta = { midday = { gradePainel_op = 0.0, gradeBorda_op = 0.0 } } } }
+choices.5x3-cheia = { name = { en = "5 x 3 full screen (no info)", pt_BR = "5 x 3 tela cheia (sem ficha)", es = "5 x 3 pantalla completa (sin ficha)", ru = "5 x 3 во весь экран (без инфо)" }, vars = { gradeCols = 5, gradeRows = 3, gradeH = 0.8, gradeFicha_op = 0.0, gradePainel_op = 0.0, gradeBorda_op = 0.0 }, with = { paleta = { midday = { gradePainel_op = 0.0, gradeBorda_op = 0.0 } } } }
+choices.6x4-cheia = { name = { en = "6 x 4 full screen (no info)", pt_BR = "6 x 4 tela cheia (sem ficha)", es = "6 x 4 pantalla completa (sin ficha)", ru = "6 x 4 во весь экран (без инфо)" }, vars = { gradeCols = 6, gradeRows = 4, gradeH = 0.8, gradeFicha_op = 0.0, gradePainel_op = 0.0, gradeBorda_op = 0.0 }, with = { paleta = { midday = { gradePainel_op = 0.0, gradeBorda_op = 0.0 } } } }
+
+[options.cortexto]
+# o subset "cortexto" do tema original
+name = { en = "List text color", pt_BR = "Cor do texto das listas", es = "Color del texto de las listas", ru = "Цвет текста списков" }
+default = "paleta"
+order = ["paleta", "branco", "creme", "ciano"]
+choices.paleta = { name = { en = "From the palette (default)", pt_BR = "Da paleta (padrão)", es = "De la paleta (predeterminado)", ru = "Из палитры (по умолчанию)" } }
+
+choices.branco = { name = { en = "White", pt_BR = "Branco", es = "Blanco", ru = "Белый" }, vars = { gamelist_color = "#E6E8F0FF", md-name_color = "#FFFFFFFF", md-genre_color = "#FFFFFFFF" } }
+
+choices.creme = { name = { en = "Cream", pt_BR = "Creme", es = "Crema", ru = "Кремовый" }, vars = { gamelist_color = "#EFE2C8FF", md-name_color = "#FFF3DCFF", md-genre_color = "#FFF3DCFF" } }
+
+choices.ciano = { name = { en = "Light cyan", pt_BR = "Ciano claro", es = "Cian claro", ru = "Светло-голубой" }, vars = { gamelist_color = "#BFE9F7FF", md-name_color = "#DFF7FFFF", md-genre_color = "#DFF7FFFF" } }
+
+[options.cardsel]
+# o subset "cardsel" do tema original
+name = { en = "Selected card", pt_BR = "Card selecionado", es = "Tarjeta seleccionada", ru = "Выбранная карточка" }
+default = "ampliado"
+order = ["ampliado", "normal"]
+choices.ampliado = { name = { en = "Enlarged (default)", pt_BR = "Ampliado (padrão)", es = "Ampliada (predeterminado)", ru = "Увеличенная (по умолчанию)" } }
+
+choices.normal = { name = { en = "Normal", pt_BR = "Normal", es = "Normal", ru = "Обычная" }, vars = { systemcarousel_rect_h = 0.2871, systemcarousel_rect_w = 2.0625, systemcarousel_rect_x = -0.7969, systemcarousel_selected_scale = 1.15, e-anel_rect_h = 0.2583, e-anel_rect_w = 0.1469, e-anel_rect_x = 0.1609, e-barra-titulo_rect_x = 0.0344, e-barra-titulo_rect_y = 0.3667, e-system-name_rect_w = 0.6875, e-system-name_rect_x = 0.05, e-system-name_rect_y = 0.3833, e-info-sistema_rect_x = 0.0531, e-info-sistema_rect_y = 0.4146, e-placa_rect_x = 0.0219, e-placa_rect_y = 0.3563, e-placa_rect_w = 0.9531, e-placa_rect_h = 0.1083 } }
+
+[options.logomidia]
+# o subset "logomidia" do tema original
+name = { en = "Logo and media beside the TV", pt_BR = "Logo e mídia ao lado da TV", es = "Logo y medios junto a la TV", ru = "Логотип и медиа рядом с ТВ" }
+default = "desligado"
+order = ["desligado", "ligado"]
+choices.desligado = { name = { en = "Off (default)", pt_BR = "Desligado (padrão)", es = "Desactivado (predeterminado)", ru = "Выкл. (по умолчанию)" } }
+
+choices.ligado = { name = { en = "On (logo and cover right of the TV)", pt_BR = "Ligado (logo e capa à direita da TV)", es = "Activado (logo y portada a la derecha de la TV)", ru = "Вкл. (логотип и обложка справа от ТВ)" }, vars = { md-name_rect_h = 0.0417, md-name_rect_w = 0.4938, md-name_rect_x = 0.0375, md-name_rect_y = 0.4958, md-rating_rect_x = 0.5375, md-rating_rect_y = 0.5, md-releasedate_rect_x = 0.2, md-releasedate_rect_y = 0.5729, md-lastplayed_rect_w = 0.1406, md-lastplayed_rect_x = 0.3625, md-lastplayed_rect_y = 0.5729, md-players_rect_w = 0.1187, md-players_rect_x = 0.5156, md-players_rect_y = 0.5729, md-developer_rect_w = 0.15, md-developer_rect_x = 0.0375, md-developer_rect_y = 0.6354, md-publisher_rect_x = 0.2, md-description_rect_h = 0.2188, md-description_rect_w = 0.6062, md-description_rect_y = 0.6833, e-ficha-painel_rect_h = 0.4375, e-ficha-painel_rect_y = 0.475, e-ficha-painel_src_0 = "_inc/v4/painel-ficha-baixo.png", e-ficha-borda_src_0 = "_inc/v4/painel-ficha-baixo-borda.png", e-rot-lanc_rect_h = 0.0271, e-rot-lanc_rect_w = 0.15, e-rot-lanc_rect_x = 0.2, e-rot-lanc_rect_y = 0.5458, e-rot-jog_rect_w = 0.1187, e-rot-jog_rect_x = 0.5156, e-rot-jog_rect_y = 0.5458, e-rot-ult_rect_w = 0.1406, e-rot-ult_rect_x = 0.3625, e-rot-ult_rect_y = 0.5458, e-rot-dev_rect_y = 0.6083, e-rot-vezes_rect_w = 0.1187, e-rot-vezes_rect_x = 0.5156, e-fio-desc_rect_y = 0.675, md-marquee_opacity = 1.0, md-genre_rect_x = 0.0375, md-genre_rect_y = 0.5729, md-genre_rect_w = 0.15, md-genre_rect_h = 0.0333, e-midia-painel_opacity = 0.78431, e-midia-borda_opacity = 0.14902, e-midia-filete_opacity = 1.0 }, with = { paleta = { midday = { e-midia-painel_opacity = 0.92941, e-midia-borda_opacity = 0.12157 } } } }
+
+[options.fundojogos]
+# o subset "fundojogos" do tema original
+name = { en = "Games background", pt_BR = "Fundo dos jogos", es = "Fondo de los juegos", ru = "Фон игр" }
+default = "screenshot"
+order = ["screenshot", "arte"]
+choices.screenshot = { name = { en = "Game screenshot (default)", pt_BR = "Captura do jogo (padrão)", es = "Captura del juego (predeterminado)", ru = "Скриншот игры (по умолчанию)" } }
+
+choices.arte = { name = { en = "System art", pt_BR = "Arte do sistema", es = "Arte del sistema", ru = "Арт системы" }, vars = { md-image_rect_w = 0.3438, md-image_rect_h = 0.325, md-image_rect_x = 0.2062, md-image_rect_y = 0.2729, md-image_z = 120, e-veu-shot_opacity = 0.0 } }
+
+
+[options.musica]
+name = { en = "Music", pt_BR = "Música", es = "Música", ru = "Музыка" }
+# v24.7: 2 faixas novas (Vila Silenciosa e Recife Sereno) + as duas em sequência; padrão = sequência
+default = "duas"
+order = ["vila", "recife", "duas", "desligada"]
+choices.vila = { name = { en = "Silent Village", pt_BR = "Vila Silenciosa", es = "Villa Silenciosa", ru = "Тихая деревня" }, vars = { musica = "music/01-vila-silenciosa.ogg" } }
+choices.recife = { name = { en = "Serene Reef", pt_BR = "Recife Sereno", es = "Arrecife Sereno", ru = "Тихий риф" }, vars = { musica = "music/02-recife-sereno.ogg" } }
+choices.duas = { name = { en = "Both in sequence (loop)", pt_BR = "As duas em sequência (loop)", es = "Las dos en secuencia (bucle)", ru = "Обе подряд (по кругу)" }, vars = { musica = "music/00-as-duas-em-sequencia.ogg" } }
+choices.desligada = { name = { en = "Off", pt_BR = "Desligada", es = "Desactivada", ru = "Выкл." }, vars = { musica = "" } }
+
+[options.brilho-sistemas]
+# v13: véu escuro (e-veu, #06070C a 62 %) na tela de sistemas. Nos níveis claros entra uma sombra suave só atrás do nome/info do sistema.
+name = { en = "Background brightness: systems", pt_BR = "Brilho do fundo: sistemas", es = "Brillo del fondo: sistemas", ru = "Яркость фона: системы" }
+default = "medio"
+order = ["escuro", "medio", "claro", "muito-claro", "sem-veu"]
+choices.escuro = { name = { en = "Dark - veil 62%", pt_BR = "Escuro - véu 62%", es = "Oscuro - velo 62%", ru = "Тёмный - вуаль 62%" }, vars = { veuSis_op = 1.0, sombraTexto_op = 0.0 } }
+choices.medio = { name = { en = "Medium - veil 40% (default)", pt_BR = "Médio - véu 40% (padrão)", es = "Medio - velo 40% (predeterminado)", ru = "Средний - вуаль 40% (по умолчанию)" }, vars = { veuSis_op = 0.65, sombraTexto_op = 0.35 } }
+choices.claro = { name = { en = "Light - veil 25%", pt_BR = "Claro - véu 25%", es = "Claro - velo 25%", ru = "Светлый - вуаль 25%" }, vars = { veuSis_op = 0.4, sombraTexto_op = 0.5 } }
+choices.muito-claro = { name = { en = "Very light - veil 9%", pt_BR = "Muito claro - véu 9%", es = "Muy claro - velo 9%", ru = "Очень светлый - вуаль 9%" }, vars = { veuSis_op = 0.15, sombraTexto_op = 0.6 } }
+choices.sem-veu = { name = { en = "No veil - 0%", pt_BR = "Sem véu - 0%", es = "Sin velo - 0%", ru = "Без вуали - 0%" }, vars = { veuSis_op = 0.0, sombraTexto_op = 0.7 } }
+
+[options.brilho-jogos]
+# v13/v14: véus da tela de jogos (e-veu 62 % e e-veu-shot 35 % sobre a captura). Os painéis ficam como na v12.
+name = { en = "Background brightness: games", pt_BR = "Brilho do fundo: jogos", es = "Brillo del fondo: juegos", ru = "Яркость фона: игры" }
+default = "medio"
+order = ["escuro", "medio", "claro", "muito-claro", "sem-veu"]
+choices.escuro = { name = { en = "Dark - veil 62%", pt_BR = "Escuro - véu 62%", es = "Oscuro - velo 62%", ru = "Тёмный - вуаль 62%" }, vars = { veuJog_op = 1.0, e-veu-shot_opacity = 1.0 } }
+choices.medio = { name = { en = "Medium - veil 40% (default)", pt_BR = "Médio - véu 40% (padrão)", es = "Medio - velo 40% (predeterminado)", ru = "Средний - вуаль 40% (по умолчанию)" }, vars = { veuJog_op = 0.65, e-veu-shot_opacity = 0.6 } }
+choices.claro = { name = { en = "Light - veil 25%", pt_BR = "Claro - véu 25%", es = "Claro - velo 25%", ru = "Светлый - вуаль 25%" }, vars = { veuJog_op = 0.4, e-veu-shot_opacity = 0.3 } }
+choices.muito-claro = { name = { en = "Very light - veil 9%", pt_BR = "Muito claro - véu 9%", es = "Muy claro - velo 9%", ru = "Очень светлый - вуаль 9%" }, vars = { veuJog_op = 0.15, e-veu-shot_opacity = 0.0 } }
+choices.sem-veu = { name = { en = "No veil - 0%", pt_BR = "Sem véu - 0%", es = "Sin velo - 0%", ru = "Без вуали - 0%" }, vars = { veuJog_op = 0.0, e-veu-shot_opacity = 0.0 } }

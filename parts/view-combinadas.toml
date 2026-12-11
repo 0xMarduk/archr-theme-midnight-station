@@ -1,0 +1,3587 @@
+# v22: combinações "Sistemas: X · Jogos: Y" (v24.2: nome curto "X + Y") (o Launcher só tem uma Visualização por vez).
+# Gerado por script: cada uma herda a tela de jogos e os detalhes de Y (base) e troca a tela de sistemas pela de X.
+
+[view.mix-detailed-grid]
+name = { en = "Detailed + Grid", pt_BR = "Detalhada + Grade", es = "Detallada + Cuadrícula", ru = "Подробный + Сетка" }
+base = "grid"
+
+[view.mix-detailed-grid.systems]
+remove = ["help", "systemcarousel", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-barra-titulo", "e-sombra-texto", "e-system-name", "e-info-sistema", "e-system-logo", "e-logo-filete", "e-info-icon", "systeminfo", "e-console", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco"]
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-help"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "$help_badge"
+color = "$texto"
+z = 995
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-systemcarousel"
+kind = "carousel"
+of = "systems"
+axis = "horizontal"
+visible = 15
+rect = { h = "$systemcarousel_rect_h", w = "$systemcarousel_rect_w", x = "$systemcarousel_rect_x", y = 0.1 }
+valign = "top"
+item = { color = "$texto", font = "$fonteSemi", h = 0.2208, image = ["$systemcarousel_item_image_0", "$systemcarousel_item_image_1", "system.image"], size = 0.03, text = "${item.name}", w = 0.125 }
+loop = true
+opacity = 0.5
+selected = { opacity = 1.0, scale = "$systemcarousel_selected_scale", frame = { color = "$anelCor", width = 0.005, radius = 0.015 } }
+z = 160
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-bg-image"
+kind = "rect"
+fill = "#0C0D14FF"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+opacity = "$bg-image_opacity"
+z = 0
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-fundo"
+kind = "image"
+src = ["$e-fundo_src_0", "_inc/fundos-desfocados/${system}.jpg"]
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$bg-image_opacity"
+z = 4
+select = { duration = 0.25 }
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-veu"
+kind = "rect"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fill = "$veuJogos"
+opacity = "$veuSis_op"
+z = 24
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-tab-system"
+kind = "image"
+src = "$logoTopo"
+rect = { h = 0.0583, w = 0.3219, x = 0.0375, y = 0.0042 }
+fit = "stretch"
+z = 200
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-aba-luz"
+kind = "rect"
+rect = { h = 0.0042, w = 0.3031, x = 0.0563, y = 0.0667 }
+fill = "$acento"
+z = 204
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-barra-titulo"
+kind = "rect"
+rect = { h = 0.0458, w = 0.0047, x = "$e-barra-titulo_rect_x", y = "$e-barra-titulo_rect_y" }
+fill = "$acento"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-sombra-texto"
+kind = "image"
+src = "_inc/imagens/sombra-titulo.png"
+rect = { h = 0.18, w = 1.0, x = 0.0, y = 0.315 }
+fit = "stretch"
+opacity = "$sombraTexto_op"
+z = 26
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-system-name"
+kind = "image"
+src = "$e-system-name_src"
+rect = { h = 0.0679, w = "$e-system-name_rect_w", x = "$e-system-name_rect_x", y = "$e-system-name_rect_y" }
+anchor = "left"
+align = "left"
+tint = "$texto"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-info-sistema"
+kind = "image"
+src = "_inc/sistemas/info/${system}.png"
+rect = { h = 0.0333, w = 0.5938, x = "$e-info-sistema_rect_x", y = "$e-info-sistema_rect_y" }
+fit = "stretch"
+tint = "$infoSistema"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-system-logo"
+kind = "image"
+src = "_inc/sistemas/logos-faixa/${system}.png"
+rect = { h = 0.1333, w = 0.35, x = 0.0344, y = 0.6417 }
+fit = "contain"
+align = "left"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 180
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-logo-filete"
+kind = "image"
+src = "_inc/v5/filete.png"
+rect = { h = 0.0021, w = 0.3125, x = 0.0375, y = 0.7854 }
+fit = "stretch"
+opacity = 0.16
+tint = "#FFFFFFFF"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-info-icon"
+kind = "image"
+src = "_inc/v5/icone-jogos.png"
+rect = { h = 0.025, w = 0.025, x = 0.0375, y = 0.8208 }
+anchor = "left"
+align = "left"
+tint = "$infoFaixa"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-systeminfo"
+kind = "text"
+text = "${system.games.full}"
+rect = { h = 0.0417, w = 0.3, x = 0.0719, y = 0.8 }
+color = "$infoFaixa"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+font = "$fonteRegular"
+size = 0.024
+z = 200
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-console"
+kind = "image"
+src = "_inc/v5/consoles/${system}.png"
+fallback = ["system.image"]
+rect = { h = 0.4375, w = 0.4219, x = 0.7719, y = 0.9042 }
+anchor = "bottom"
+enter = { from = "right", distance = 0.5, duration = 0.4, delay = 0.06, ease = "out" }
+select = { from = "right", distance = 0.5, duration = 0.4, delay = 0.06, ease = "out" }
+z = 176
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-faixa-sis"
+kind = "rect"
+rect = { h = 0.26, w = 1.0, x = 0.0, y = 0.62 }
+fill = "$faixaSis"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 170
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-faixa-sis-fio"
+kind = "rect"
+rect = { h = 0.0021, w = 1.0, x = 0.0, y = 0.62 }
+fill = "#FFFFFF2E"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 171
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-posicao"
+kind = "text"
+text = "${list.index} / ${list.total}"
+rect = { h = 0.0417, w = 0.15, x = 0.38, y = 0.8 }
+color = "$posFaixa"
+font = "$fonteRegular"
+size = 0.022
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-placa-nome"
+kind = "rect"
+rect = { h = "$e-placa_rect_h", w = "$e-placa_rect_w", x = "$e-placa_rect_x", y = "$e-placa_rect_y" }
+fill = "$placaNome"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 150
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-vidro-foco"
+kind = "panel"
+style = "glass"
+rect = { h = "$e-anel_rect_h", w = "$e-anel_rect_w", x = "$e-anel_rect_x", y = 0.0979 }
+radius = 0.03
+z = 150
+# v24.8: some na troca de sistema e reaparece quando o card novo assenta (sem "card fantasma")
+select = { duration = 0.3, delay = 0.2, ease = "out" }
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 240
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-topo-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+rotate = 180
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 190
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-topo-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+z = 194
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-topo-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 196
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-faixa-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.925 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 246
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-faixa-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+z = 244
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-e-scan"
+kind = "image"
+src = "_inc/imagens/scanlines.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$e-scan_opacity"
+z = 178
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-status-capsula"
+kind = "rect"
+rect = { h = 0.0542, w = 0.2625, x = 0.7175, y = 0.0021 }
+fill = "$placaNome"
+radius = 0.0271
+z = 995
+
+[[view.mix-detailed-grid.systems.el]]
+id = "s-status"
+kind = "status"
+rect = { h = 0.0417, w = 0.43, x = 0.55, y = 0.0083 }
+color = "$texto"
+z = 996
+
+[view.mix-detailed-lista]
+name = { en = "Detailed + List", pt_BR = "Detalhada + Lista", es = "Detallada + Lista", ru = "Подробный + Список" }
+base = "lista"
+
+[view.mix-detailed-lista.systems]
+remove = ["help", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "e-info-sistema", "systeminfo", "e-console", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "l-lista-painel", "l-lista-borda", "l-lista-filete", "systemlist", "l-ficha-painel", "l-ficha-borda", "l-ficha-filete", "l-fio", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco"]
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-help"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "$help_badge"
+color = "$texto"
+z = 995
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-systemcarousel"
+kind = "carousel"
+of = "systems"
+axis = "horizontal"
+visible = 15
+rect = { h = "$systemcarousel_rect_h", w = "$systemcarousel_rect_w", x = "$systemcarousel_rect_x", y = 0.1 }
+valign = "top"
+item = { color = "$texto", font = "$fonteSemi", h = 0.2208, image = ["$systemcarousel_item_image_0", "$systemcarousel_item_image_1", "system.image"], size = 0.03, text = "${item.name}", w = 0.125 }
+loop = true
+opacity = 0.5
+selected = { opacity = 1.0, scale = "$systemcarousel_selected_scale", frame = { color = "$anelCor", width = 0.005, radius = 0.015 } }
+z = 160
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-bg-image"
+kind = "rect"
+fill = "#0C0D14FF"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+opacity = "$bg-image_opacity"
+z = 0
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-fundo"
+kind = "image"
+src = ["$e-fundo_src_0", "_inc/fundos-desfocados/${system}.jpg"]
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$bg-image_opacity"
+z = 4
+select = { duration = 0.25 }
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-veu"
+kind = "rect"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fill = "$veuJogos"
+opacity = "$veuSis_op"
+z = 24
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-tab-system"
+kind = "image"
+src = "$logoTopo"
+rect = { h = 0.0583, w = 0.3219, x = 0.0375, y = 0.0042 }
+fit = "stretch"
+z = 200
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-aba-luz"
+kind = "rect"
+rect = { h = 0.0042, w = 0.3031, x = 0.0563, y = 0.0667 }
+fill = "$acento"
+z = 204
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-barra-titulo"
+kind = "rect"
+rect = { h = 0.0458, w = 0.0047, x = "$e-barra-titulo_rect_x", y = "$e-barra-titulo_rect_y" }
+fill = "$acento"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-sombra-texto"
+kind = "image"
+src = "_inc/imagens/sombra-titulo.png"
+rect = { h = 0.18, w = 1.0, x = 0.0, y = 0.315 }
+fit = "stretch"
+opacity = "$sombraTexto_op"
+z = 26
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-system-name"
+kind = "image"
+src = "$e-system-name_src"
+rect = { h = 0.0679, w = "$e-system-name_rect_w", x = "$e-system-name_rect_x", y = "$e-system-name_rect_y" }
+anchor = "left"
+align = "left"
+tint = "$texto"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-info-sistema"
+kind = "image"
+src = "_inc/sistemas/info/${system}.png"
+rect = { h = 0.0333, w = 0.5938, x = "$e-info-sistema_rect_x", y = "$e-info-sistema_rect_y" }
+fit = "stretch"
+tint = "$infoSistema"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-system-logo"
+kind = "image"
+src = "_inc/sistemas/logos-faixa/${system}.png"
+rect = { h = 0.1333, w = 0.35, x = 0.0344, y = 0.6417 }
+fit = "contain"
+align = "left"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 180
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-logo-filete"
+kind = "image"
+src = "_inc/v5/filete.png"
+rect = { h = 0.0021, w = 0.3125, x = 0.0375, y = 0.7854 }
+fit = "stretch"
+opacity = 0.16
+tint = "#FFFFFFFF"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-info-icon"
+kind = "image"
+src = "_inc/v5/icone-jogos.png"
+rect = { h = 0.025, w = 0.025, x = 0.0375, y = 0.8208 }
+anchor = "left"
+align = "left"
+tint = "$infoFaixa"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-systeminfo"
+kind = "text"
+text = "${system.games.full}"
+rect = { h = 0.0417, w = 0.3, x = 0.0719, y = 0.8 }
+color = "$infoFaixa"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+font = "$fonteRegular"
+size = 0.024
+z = 200
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-console"
+kind = "image"
+src = "_inc/v5/consoles/${system}.png"
+fallback = ["system.image"]
+rect = { h = 0.4375, w = 0.4219, x = 0.7719, y = 0.9042 }
+anchor = "bottom"
+enter = { from = "right", distance = 0.5, duration = 0.4, delay = 0.06, ease = "out" }
+select = { from = "right", distance = 0.5, duration = 0.4, delay = 0.06, ease = "out" }
+z = 176
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-faixa-sis"
+kind = "rect"
+rect = { h = 0.26, w = 1.0, x = 0.0, y = 0.62 }
+fill = "$faixaSis"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 170
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-faixa-sis-fio"
+kind = "rect"
+rect = { h = 0.0021, w = 1.0, x = 0.0, y = 0.62 }
+fill = "#FFFFFF2E"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 171
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-posicao"
+kind = "text"
+text = "${list.index} / ${list.total}"
+rect = { h = 0.0417, w = 0.15, x = 0.38, y = 0.8 }
+color = "$posFaixa"
+font = "$fonteRegular"
+size = 0.022
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-placa-nome"
+kind = "rect"
+rect = { h = "$e-placa_rect_h", w = "$e-placa_rect_w", x = "$e-placa_rect_x", y = "$e-placa_rect_y" }
+fill = "$placaNome"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 150
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-vidro-foco"
+kind = "panel"
+style = "glass"
+rect = { h = "$e-anel_rect_h", w = "$e-anel_rect_w", x = "$e-anel_rect_x", y = 0.0979 }
+radius = 0.03
+z = 150
+# v24.8: some na troca de sistema e reaparece quando o card novo assenta (sem "card fantasma")
+select = { duration = 0.3, delay = 0.2, ease = "out" }
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 240
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-topo-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+rotate = 180
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 190
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-topo-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+z = 194
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-topo-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 196
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-faixa-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.925 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 246
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-faixa-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+z = 244
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-e-scan"
+kind = "image"
+src = "_inc/imagens/scanlines.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$e-scan_opacity"
+z = 178
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-status-capsula"
+kind = "rect"
+rect = { h = 0.0542, w = 0.2625, x = 0.7175, y = 0.0021 }
+fill = "$placaNome"
+radius = 0.0271
+z = 995
+
+[[view.mix-detailed-lista.systems.el]]
+id = "s-status"
+kind = "status"
+rect = { h = 0.0417, w = 0.43, x = 0.55, y = 0.0083 }
+color = "$texto"
+z = 996
+
+[view.mix-detailed-vitrine]
+name = { en = "Detailed + Showcase", pt_BR = "Detalhada + Vitrine", es = "Detallada + Vitrina", ru = "Подробный + Витрина" }
+base = "vitrine"
+
+[view.mix-detailed-vitrine.systems]
+remove = ["help", "systemcarousel", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "systeminfo", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "v-faixa", "v-faixa-luz-topo", "v-faixa-luz-base", "v-faixa-brilho-topo", "v-faixa-brilho-base", "v-cartao", "v-placa", "v-placa-brilho-topo", "v-placa-brilho-base", "v-barras-esq", "v-barras-dir", "v-traco-esq", "v-traco-dir", "v-info", "v-info-semano"]
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-help"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "$help_badge"
+color = "$texto"
+z = 995
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-systemcarousel"
+kind = "carousel"
+of = "systems"
+axis = "horizontal"
+visible = 15
+rect = { h = "$systemcarousel_rect_h", w = "$systemcarousel_rect_w", x = "$systemcarousel_rect_x", y = 0.1 }
+valign = "top"
+item = { color = "$texto", font = "$fonteSemi", h = 0.2208, image = ["$systemcarousel_item_image_0", "$systemcarousel_item_image_1", "system.image"], size = 0.03, text = "${item.name}", w = 0.125 }
+loop = true
+opacity = 0.5
+selected = { opacity = 1.0, scale = "$systemcarousel_selected_scale", frame = { color = "$anelCor", width = 0.005, radius = 0.015 } }
+z = 160
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-bg-image"
+kind = "rect"
+fill = "#0C0D14FF"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+opacity = "$bg-image_opacity"
+z = 0
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-fundo"
+kind = "image"
+src = ["$e-fundo_src_0", "_inc/fundos-desfocados/${system}.jpg"]
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$bg-image_opacity"
+z = 4
+select = { duration = 0.25 }
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-veu"
+kind = "rect"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fill = "$veuJogos"
+opacity = "$veuSis_op"
+z = 24
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-tab-system"
+kind = "image"
+src = "$logoTopo"
+rect = { h = 0.0583, w = 0.3219, x = 0.0375, y = 0.0042 }
+fit = "stretch"
+z = 200
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-aba-luz"
+kind = "rect"
+rect = { h = 0.0042, w = 0.3031, x = 0.0563, y = 0.0667 }
+fill = "$acento"
+z = 204
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-barra-titulo"
+kind = "rect"
+rect = { h = 0.0458, w = 0.0047, x = "$e-barra-titulo_rect_x", y = "$e-barra-titulo_rect_y" }
+fill = "$acento"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-sombra-texto"
+kind = "image"
+src = "_inc/imagens/sombra-titulo.png"
+rect = { h = 0.18, w = 1.0, x = 0.0, y = 0.315 }
+fit = "stretch"
+opacity = "$sombraTexto_op"
+z = 26
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-system-name"
+kind = "image"
+src = "$e-system-name_src"
+rect = { h = 0.0679, w = "$e-system-name_rect_w", x = "$e-system-name_rect_x", y = "$e-system-name_rect_y" }
+anchor = "left"
+align = "left"
+tint = "$texto"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-info-sistema"
+kind = "image"
+src = "_inc/sistemas/info/${system}.png"
+rect = { h = 0.0333, w = 0.5938, x = "$e-info-sistema_rect_x", y = "$e-info-sistema_rect_y" }
+fit = "stretch"
+tint = "$infoSistema"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-system-logo"
+kind = "image"
+src = "_inc/sistemas/logos-faixa/${system}.png"
+rect = { h = 0.1333, w = 0.35, x = 0.0344, y = 0.6417 }
+fit = "contain"
+align = "left"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 180
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-logo-filete"
+kind = "image"
+src = "_inc/v5/filete.png"
+rect = { h = 0.0021, w = 0.3125, x = 0.0375, y = 0.7854 }
+fit = "stretch"
+opacity = 0.16
+tint = "#FFFFFFFF"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-info-icon"
+kind = "image"
+src = "_inc/v5/icone-jogos.png"
+rect = { h = 0.025, w = 0.025, x = 0.0375, y = 0.8208 }
+anchor = "left"
+align = "left"
+tint = "$infoFaixa"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-systeminfo"
+kind = "text"
+text = "${system.games.full}"
+rect = { h = 0.0417, w = 0.3, x = 0.0719, y = 0.8 }
+color = "$infoFaixa"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+font = "$fonteRegular"
+size = 0.024
+z = 200
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-console"
+kind = "image"
+src = "_inc/v5/consoles/${system}.png"
+fallback = ["system.image"]
+rect = { h = 0.4375, w = 0.4219, x = 0.7719, y = 0.9042 }
+anchor = "bottom"
+enter = { from = "right", distance = 0.5, duration = 0.4, delay = 0.06, ease = "out" }
+select = { from = "right", distance = 0.5, duration = 0.4, delay = 0.06, ease = "out" }
+z = 176
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-faixa-sis"
+kind = "rect"
+rect = { h = 0.26, w = 1.0, x = 0.0, y = 0.62 }
+fill = "$faixaSis"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 170
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-faixa-sis-fio"
+kind = "rect"
+rect = { h = 0.0021, w = 1.0, x = 0.0, y = 0.62 }
+fill = "#FFFFFF2E"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 171
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-posicao"
+kind = "text"
+text = "${list.index} / ${list.total}"
+rect = { h = 0.0417, w = 0.15, x = 0.38, y = 0.8 }
+color = "$posFaixa"
+font = "$fonteRegular"
+size = 0.022
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-placa-nome"
+kind = "rect"
+rect = { h = "$e-placa_rect_h", w = "$e-placa_rect_w", x = "$e-placa_rect_x", y = "$e-placa_rect_y" }
+fill = "$placaNome"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 150
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-vidro-foco"
+kind = "panel"
+style = "glass"
+rect = { h = "$e-anel_rect_h", w = "$e-anel_rect_w", x = "$e-anel_rect_x", y = 0.0979 }
+radius = 0.03
+z = 150
+# v24.8: some na troca de sistema e reaparece quando o card novo assenta (sem "card fantasma")
+select = { duration = 0.3, delay = 0.2, ease = "out" }
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 240
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-topo-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+rotate = 180
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 190
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-topo-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+z = 194
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-topo-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 196
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-faixa-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.925 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 246
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-faixa-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+z = 244
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-e-scan"
+kind = "image"
+src = "_inc/imagens/scanlines.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$e-scan_opacity"
+z = 178
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-status-capsula"
+kind = "rect"
+rect = { h = 0.0542, w = 0.2625, x = 0.7175, y = 0.0021 }
+fill = "$placaNome"
+radius = 0.0271
+z = 995
+
+[[view.mix-detailed-vitrine.systems.el]]
+id = "s-status"
+kind = "status"
+rect = { h = 0.0417, w = 0.43, x = 0.55, y = 0.0083 }
+color = "$texto"
+z = 996
+
+[view.mix-grid-detailed]
+name = { en = "Grid + Detailed", pt_BR = "Grade + Detalhada", es = "Cuadrícula + Detallada", ru = "Сетка + Подробный" }
+base = "detailed"
+
+[view.mix-grid-detailed.systems]
+remove = ["help", "systemcarousel", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-barra-titulo", "e-sombra-texto", "e-system-name", "e-info-sistema", "e-system-logo", "e-logo-filete", "e-info-icon", "systeminfo", "e-console", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco"]
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-help"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "$help_badge"
+color = "$texto"
+z = 995
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-systemcarousel"
+kind = "carousel"
+of = "systems"
+axis = "horizontal"
+visible = 15
+rect = { h = "$systemcarousel_rect_h", w = "$systemcarousel_rect_w", x = "$systemcarousel_rect_x", y = 0.1 }
+valign = "top"
+item = { color = "$texto", font = "$fonteSemi", h = 0.2208, image = ["$systemcarousel_item_image_0", "$systemcarousel_item_image_1", "system.image"], size = 0.03, text = "${item.name}", w = 0.125 }
+loop = true
+opacity = 0.5
+selected = { opacity = 1.0, scale = "$systemcarousel_selected_scale", frame = { color = "$anelCor", width = 0.005, radius = 0.015 } }
+z = 160
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-bg-image"
+kind = "rect"
+fill = "#0C0D14FF"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+opacity = "$bg-image_opacity"
+z = 0
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-fundo"
+kind = "image"
+src = ["$e-fundo_src_0", "_inc/fundos-desfocados/${system}.jpg"]
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$bg-image_opacity"
+z = 4
+select = { duration = 0.25 }
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-veu"
+kind = "rect"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fill = "$veuJogos"
+opacity = "$veuSis_op"
+z = 24
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-tab-system"
+kind = "image"
+src = "$logoTopo"
+rect = { h = 0.0583, w = 0.3219, x = 0.0375, y = 0.0042 }
+fit = "stretch"
+z = 200
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-aba-luz"
+kind = "rect"
+rect = { h = 0.0042, w = 0.3031, x = 0.0563, y = 0.0667 }
+fill = "$acento"
+z = 204
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-barra-titulo"
+kind = "rect"
+rect = { h = 0.0458, w = 0.0047, x = "$e-barra-titulo_rect_x", y = "$e-barra-titulo_rect_y" }
+fill = "$acento"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-sombra-texto"
+kind = "image"
+src = "_inc/imagens/sombra-titulo.png"
+rect = { h = 0.18, w = 1.0, x = 0.0, y = 0.315 }
+fit = "stretch"
+opacity = "$sombraTexto_op"
+z = 26
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-system-name"
+kind = "image"
+src = "$e-system-name_src"
+rect = { h = 0.0679, w = "$e-system-name_rect_w", x = "$e-system-name_rect_x", y = "$e-system-name_rect_y" }
+anchor = "left"
+align = "left"
+tint = "$texto"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-info-sistema"
+kind = "image"
+src = "_inc/sistemas/info/${system}.png"
+rect = { h = 0.0333, w = 0.5938, x = "$e-info-sistema_rect_x", y = "$e-info-sistema_rect_y" }
+fit = "stretch"
+tint = "$infoSistema"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-system-logo"
+kind = "image"
+src = "_inc/sistemas/logos-faixa/${system}.png"
+rect = { h = 0.1333, w = 0.35, x = 0.0344, y = 0.6417 }
+fit = "contain"
+align = "left"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 180
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-logo-filete"
+kind = "image"
+src = "_inc/v5/filete.png"
+rect = { h = 0.0021, w = 0.3125, x = 0.0375, y = 0.7854 }
+fit = "stretch"
+opacity = 0.16
+tint = "#FFFFFFFF"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-info-icon"
+kind = "image"
+src = "_inc/v5/icone-jogos.png"
+rect = { h = 0.025, w = 0.025, x = 0.0375, y = 0.8208 }
+anchor = "left"
+align = "left"
+tint = "$infoFaixa"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-systeminfo"
+kind = "text"
+text = "${system.games.full}"
+rect = { h = 0.0417, w = 0.3, x = 0.0719, y = 0.8 }
+color = "$infoFaixa"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+font = "$fonteRegular"
+size = 0.024
+z = 200
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-console"
+kind = "image"
+src = "_inc/v5/consoles/${system}.png"
+fallback = ["system.image"]
+rect = { h = 0.4375, w = 0.4219, x = 0.7719, y = 0.9042 }
+anchor = "bottom"
+enter = { from = "right", distance = 0.5, duration = 0.4, delay = 0.06, ease = "out" }
+select = { from = "right", distance = 0.5, duration = 0.4, delay = 0.06, ease = "out" }
+z = 176
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-faixa-sis"
+kind = "rect"
+rect = { h = 0.26, w = 1.0, x = 0.0, y = 0.62 }
+fill = "$faixaSis"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 170
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-faixa-sis-fio"
+kind = "rect"
+rect = { h = 0.0021, w = 1.0, x = 0.0, y = 0.62 }
+fill = "#FFFFFF2E"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 171
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-posicao"
+kind = "text"
+text = "${list.index} / ${list.total}"
+rect = { h = 0.0417, w = 0.15, x = 0.38, y = 0.8 }
+color = "$posFaixa"
+font = "$fonteRegular"
+size = 0.022
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-placa-nome"
+kind = "rect"
+rect = { h = "$e-placa_rect_h", w = "$e-placa_rect_w", x = "$e-placa_rect_x", y = "$e-placa_rect_y" }
+fill = "$placaNome"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 150
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-vidro-foco"
+kind = "panel"
+style = "glass"
+rect = { h = "$e-anel_rect_h", w = "$e-anel_rect_w", x = "$e-anel_rect_x", y = 0.0979 }
+radius = 0.03
+z = 150
+# v24.8: some na troca de sistema e reaparece quando o card novo assenta (sem "card fantasma")
+select = { duration = 0.3, delay = 0.2, ease = "out" }
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 240
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-topo-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+rotate = 180
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 190
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-topo-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+z = 194
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-topo-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 196
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-faixa-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.925 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 246
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-faixa-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+z = 244
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-e-scan"
+kind = "image"
+src = "_inc/imagens/scanlines.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$e-scan_opacity"
+z = 178
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-status-capsula"
+kind = "rect"
+rect = { h = 0.0542, w = 0.2625, x = 0.7175, y = 0.0021 }
+fill = "$placaNome"
+radius = 0.0271
+z = 995
+
+[[view.mix-grid-detailed.systems.el]]
+id = "s-status"
+kind = "status"
+rect = { h = 0.0417, w = 0.43, x = 0.55, y = 0.0083 }
+color = "$texto"
+z = 996
+
+[view.mix-grid-lista]
+name = { en = "Grid + List", pt_BR = "Grade + Lista", es = "Cuadrícula + Lista", ru = "Сетка + Список" }
+base = "lista"
+
+[view.mix-grid-lista.systems]
+remove = ["help", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "e-info-sistema", "systeminfo", "e-console", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "l-lista-painel", "l-lista-borda", "l-lista-filete", "systemlist", "l-ficha-painel", "l-ficha-borda", "l-ficha-filete", "l-fio", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco"]
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-help"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "$help_badge"
+color = "$texto"
+z = 995
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-systemcarousel"
+kind = "carousel"
+of = "systems"
+axis = "horizontal"
+visible = 15
+rect = { h = "$systemcarousel_rect_h", w = "$systemcarousel_rect_w", x = "$systemcarousel_rect_x", y = 0.1 }
+valign = "top"
+item = { color = "$texto", font = "$fonteSemi", h = 0.2208, image = ["$systemcarousel_item_image_0", "$systemcarousel_item_image_1", "system.image"], size = 0.03, text = "${item.name}", w = 0.125 }
+loop = true
+opacity = 0.5
+selected = { opacity = 1.0, scale = "$systemcarousel_selected_scale", frame = { color = "$anelCor", width = 0.005, radius = 0.015 } }
+z = 160
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-bg-image"
+kind = "rect"
+fill = "#0C0D14FF"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+opacity = "$bg-image_opacity"
+z = 0
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-fundo"
+kind = "image"
+src = ["$e-fundo_src_0", "_inc/fundos-desfocados/${system}.jpg"]
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$bg-image_opacity"
+z = 4
+select = { duration = 0.25 }
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-veu"
+kind = "rect"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fill = "$veuJogos"
+opacity = "$veuSis_op"
+z = 24
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-tab-system"
+kind = "image"
+src = "$logoTopo"
+rect = { h = 0.0583, w = 0.3219, x = 0.0375, y = 0.0042 }
+fit = "stretch"
+z = 200
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-aba-luz"
+kind = "rect"
+rect = { h = 0.0042, w = 0.3031, x = 0.0563, y = 0.0667 }
+fill = "$acento"
+z = 204
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-barra-titulo"
+kind = "rect"
+rect = { h = 0.0458, w = 0.0047, x = "$e-barra-titulo_rect_x", y = "$e-barra-titulo_rect_y" }
+fill = "$acento"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-sombra-texto"
+kind = "image"
+src = "_inc/imagens/sombra-titulo.png"
+rect = { h = 0.18, w = 1.0, x = 0.0, y = 0.315 }
+fit = "stretch"
+opacity = "$sombraTexto_op"
+z = 26
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-system-name"
+kind = "image"
+src = "$e-system-name_src"
+rect = { h = 0.0679, w = "$e-system-name_rect_w", x = "$e-system-name_rect_x", y = "$e-system-name_rect_y" }
+anchor = "left"
+align = "left"
+tint = "$texto"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-info-sistema"
+kind = "image"
+src = "_inc/sistemas/info/${system}.png"
+rect = { h = 0.0333, w = 0.5938, x = "$e-info-sistema_rect_x", y = "$e-info-sistema_rect_y" }
+fit = "stretch"
+tint = "$infoSistema"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-system-logo"
+kind = "image"
+src = "_inc/sistemas/logos-faixa/${system}.png"
+rect = { h = 0.1333, w = 0.35, x = 0.0344, y = 0.6417 }
+fit = "contain"
+align = "left"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 180
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-logo-filete"
+kind = "image"
+src = "_inc/v5/filete.png"
+rect = { h = 0.0021, w = 0.3125, x = 0.0375, y = 0.7854 }
+fit = "stretch"
+opacity = 0.16
+tint = "#FFFFFFFF"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-info-icon"
+kind = "image"
+src = "_inc/v5/icone-jogos.png"
+rect = { h = 0.025, w = 0.025, x = 0.0375, y = 0.8208 }
+anchor = "left"
+align = "left"
+tint = "$infoFaixa"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-systeminfo"
+kind = "text"
+text = "${system.games.full}"
+rect = { h = 0.0417, w = 0.3, x = 0.0719, y = 0.8 }
+color = "$infoFaixa"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+font = "$fonteRegular"
+size = 0.024
+z = 200
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-console"
+kind = "image"
+src = "_inc/v5/consoles/${system}.png"
+fallback = ["system.image"]
+rect = { h = 0.4375, w = 0.4219, x = 0.7719, y = 0.9042 }
+anchor = "bottom"
+enter = { from = "right", distance = 0.5, duration = 0.4, delay = 0.06, ease = "out" }
+select = { from = "right", distance = 0.5, duration = 0.4, delay = 0.06, ease = "out" }
+z = 176
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-faixa-sis"
+kind = "rect"
+rect = { h = 0.26, w = 1.0, x = 0.0, y = 0.62 }
+fill = "$faixaSis"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 170
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-faixa-sis-fio"
+kind = "rect"
+rect = { h = 0.0021, w = 1.0, x = 0.0, y = 0.62 }
+fill = "#FFFFFF2E"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 171
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-posicao"
+kind = "text"
+text = "${list.index} / ${list.total}"
+rect = { h = 0.0417, w = 0.15, x = 0.38, y = 0.8 }
+color = "$posFaixa"
+font = "$fonteRegular"
+size = 0.022
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-placa-nome"
+kind = "rect"
+rect = { h = "$e-placa_rect_h", w = "$e-placa_rect_w", x = "$e-placa_rect_x", y = "$e-placa_rect_y" }
+fill = "$placaNome"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 150
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-vidro-foco"
+kind = "panel"
+style = "glass"
+rect = { h = "$e-anel_rect_h", w = "$e-anel_rect_w", x = "$e-anel_rect_x", y = 0.0979 }
+radius = 0.03
+z = 150
+# v24.8: some na troca de sistema e reaparece quando o card novo assenta (sem "card fantasma")
+select = { duration = 0.3, delay = 0.2, ease = "out" }
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 240
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-topo-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+rotate = 180
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 190
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-topo-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+z = 194
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-topo-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 196
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-faixa-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.925 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 246
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-faixa-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+z = 244
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-e-scan"
+kind = "image"
+src = "_inc/imagens/scanlines.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$e-scan_opacity"
+z = 178
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-status-capsula"
+kind = "rect"
+rect = { h = 0.0542, w = 0.2625, x = 0.7175, y = 0.0021 }
+fill = "$placaNome"
+radius = 0.0271
+z = 995
+
+[[view.mix-grid-lista.systems.el]]
+id = "s-status"
+kind = "status"
+rect = { h = 0.0417, w = 0.43, x = 0.55, y = 0.0083 }
+color = "$texto"
+z = 996
+
+[view.mix-grid-vitrine]
+name = { en = "Grid + Showcase", pt_BR = "Grade + Vitrine", es = "Cuadrícula + Vitrina", ru = "Сетка + Витрина" }
+base = "vitrine"
+
+[view.mix-grid-vitrine.systems]
+remove = ["help", "systemcarousel", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "systeminfo", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "v-faixa", "v-faixa-luz-topo", "v-faixa-luz-base", "v-faixa-brilho-topo", "v-faixa-brilho-base", "v-cartao", "v-placa", "v-placa-brilho-topo", "v-placa-brilho-base", "v-barras-esq", "v-barras-dir", "v-traco-esq", "v-traco-dir", "v-info", "v-info-semano"]
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-help"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "$help_badge"
+color = "$texto"
+z = 995
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-systemcarousel"
+kind = "carousel"
+of = "systems"
+axis = "horizontal"
+visible = 15
+rect = { h = "$systemcarousel_rect_h", w = "$systemcarousel_rect_w", x = "$systemcarousel_rect_x", y = 0.1 }
+valign = "top"
+item = { color = "$texto", font = "$fonteSemi", h = 0.2208, image = ["$systemcarousel_item_image_0", "$systemcarousel_item_image_1", "system.image"], size = 0.03, text = "${item.name}", w = 0.125 }
+loop = true
+opacity = 0.5
+selected = { opacity = 1.0, scale = "$systemcarousel_selected_scale", frame = { color = "$anelCor", width = 0.005, radius = 0.015 } }
+z = 160
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-bg-image"
+kind = "rect"
+fill = "#0C0D14FF"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+opacity = "$bg-image_opacity"
+z = 0
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-fundo"
+kind = "image"
+src = ["$e-fundo_src_0", "_inc/fundos-desfocados/${system}.jpg"]
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$bg-image_opacity"
+z = 4
+select = { duration = 0.25 }
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-veu"
+kind = "rect"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fill = "$veuJogos"
+opacity = "$veuSis_op"
+z = 24
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-tab-system"
+kind = "image"
+src = "$logoTopo"
+rect = { h = 0.0583, w = 0.3219, x = 0.0375, y = 0.0042 }
+fit = "stretch"
+z = 200
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-aba-luz"
+kind = "rect"
+rect = { h = 0.0042, w = 0.3031, x = 0.0563, y = 0.0667 }
+fill = "$acento"
+z = 204
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-barra-titulo"
+kind = "rect"
+rect = { h = 0.0458, w = 0.0047, x = "$e-barra-titulo_rect_x", y = "$e-barra-titulo_rect_y" }
+fill = "$acento"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-sombra-texto"
+kind = "image"
+src = "_inc/imagens/sombra-titulo.png"
+rect = { h = 0.18, w = 1.0, x = 0.0, y = 0.315 }
+fit = "stretch"
+opacity = "$sombraTexto_op"
+z = 26
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-system-name"
+kind = "image"
+src = "$e-system-name_src"
+rect = { h = 0.0679, w = "$e-system-name_rect_w", x = "$e-system-name_rect_x", y = "$e-system-name_rect_y" }
+anchor = "left"
+align = "left"
+tint = "$texto"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-info-sistema"
+kind = "image"
+src = "_inc/sistemas/info/${system}.png"
+rect = { h = 0.0333, w = 0.5938, x = "$e-info-sistema_rect_x", y = "$e-info-sistema_rect_y" }
+fit = "stretch"
+tint = "$infoSistema"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-system-logo"
+kind = "image"
+src = "_inc/sistemas/logos-faixa/${system}.png"
+rect = { h = 0.1333, w = 0.35, x = 0.0344, y = 0.6417 }
+fit = "contain"
+align = "left"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 180
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-logo-filete"
+kind = "image"
+src = "_inc/v5/filete.png"
+rect = { h = 0.0021, w = 0.3125, x = 0.0375, y = 0.7854 }
+fit = "stretch"
+opacity = 0.16
+tint = "#FFFFFFFF"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-info-icon"
+kind = "image"
+src = "_inc/v5/icone-jogos.png"
+rect = { h = 0.025, w = 0.025, x = 0.0375, y = 0.8208 }
+anchor = "left"
+align = "left"
+tint = "$infoFaixa"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-systeminfo"
+kind = "text"
+text = "${system.games.full}"
+rect = { h = 0.0417, w = 0.3, x = 0.0719, y = 0.8 }
+color = "$infoFaixa"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+font = "$fonteRegular"
+size = 0.024
+z = 200
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-console"
+kind = "image"
+src = "_inc/v5/consoles/${system}.png"
+fallback = ["system.image"]
+rect = { h = 0.4375, w = 0.4219, x = 0.7719, y = 0.9042 }
+anchor = "bottom"
+enter = { from = "right", distance = 0.5, duration = 0.4, delay = 0.06, ease = "out" }
+select = { from = "right", distance = 0.5, duration = 0.4, delay = 0.06, ease = "out" }
+z = 176
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-faixa-sis"
+kind = "rect"
+rect = { h = 0.26, w = 1.0, x = 0.0, y = 0.62 }
+fill = "$faixaSis"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 170
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-faixa-sis-fio"
+kind = "rect"
+rect = { h = 0.0021, w = 1.0, x = 0.0, y = 0.62 }
+fill = "#FFFFFF2E"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 171
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-posicao"
+kind = "text"
+text = "${list.index} / ${list.total}"
+rect = { h = 0.0417, w = 0.15, x = 0.38, y = 0.8 }
+color = "$posFaixa"
+font = "$fonteRegular"
+size = 0.022
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-placa-nome"
+kind = "rect"
+rect = { h = "$e-placa_rect_h", w = "$e-placa_rect_w", x = "$e-placa_rect_x", y = "$e-placa_rect_y" }
+fill = "$placaNome"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 150
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-vidro-foco"
+kind = "panel"
+style = "glass"
+rect = { h = "$e-anel_rect_h", w = "$e-anel_rect_w", x = "$e-anel_rect_x", y = 0.0979 }
+radius = 0.03
+z = 150
+# v24.8: some na troca de sistema e reaparece quando o card novo assenta (sem "card fantasma")
+select = { duration = 0.3, delay = 0.2, ease = "out" }
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 240
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-topo-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+rotate = 180
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 190
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-topo-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+z = 194
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-topo-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 196
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-faixa-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.925 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 246
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-faixa-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+z = 244
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-e-scan"
+kind = "image"
+src = "_inc/imagens/scanlines.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$e-scan_opacity"
+z = 178
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-status-capsula"
+kind = "rect"
+rect = { h = 0.0542, w = 0.2625, x = 0.7175, y = 0.0021 }
+fill = "$placaNome"
+radius = 0.0271
+z = 995
+
+[[view.mix-grid-vitrine.systems.el]]
+id = "s-status"
+kind = "status"
+rect = { h = 0.0417, w = 0.43, x = 0.55, y = 0.0083 }
+color = "$texto"
+z = 996
+
+[view.mix-lista-detailed]
+name = { en = "List + Detailed", pt_BR = "Lista + Detalhada", es = "Lista + Detallada", ru = "Список + Подробный" }
+base = "detailed"
+
+[view.mix-lista-detailed.systems]
+remove = ["help", "systemcarousel", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-barra-titulo", "e-sombra-texto", "e-system-name", "e-info-sistema", "e-system-logo", "e-logo-filete", "e-info-icon", "systeminfo", "e-console", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco"]
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-help"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "$help_badge"
+color = "$texto"
+z = 995
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-bg-image"
+kind = "rect"
+fill = "#0C0D14FF"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+opacity = "$bg-image_opacity"
+z = 0
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-e-fundo"
+kind = "image"
+src = ["$e-fundo_src_0", "_inc/fundos-desfocados/${system}.jpg"]
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$bg-image_opacity"
+z = 4
+select = { duration = 0.25 }
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-e-veu"
+kind = "rect"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fill = "$veuJogos"
+opacity = "$veuSis_op"
+z = 24
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-tab-system"
+kind = "image"
+src = "$logoTopo"
+rect = { h = 0.0583, w = 0.3219, x = 0.0375, y = 0.0042 }
+fit = "stretch"
+z = 200
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-e-aba-luz"
+kind = "rect"
+rect = { h = 0.0042, w = 0.3031, x = 0.0563, y = 0.0667 }
+fill = "$acento"
+z = 204
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-e-system-name"
+kind = "image"
+src = "$e-system-name_src"
+rect = { h = 0.0625, w = 0.42, x = 0.5406, y = 0.6125 }
+anchor = "left"
+align = "left"
+tint = "$texto"
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-e-info-sistema"
+kind = "image"
+src = "_inc/sistemas/info/${system}.png"
+rect = { h = 0.0333, w = 0.42, x = 0.5406, y = 0.6667 }
+fit = "contain"
+tint = "$infoSistema"
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+align = "left"
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-systeminfo"
+kind = "text"
+text = "${system.games}"
+rect = { h = 0.0417, w = 0.42, x = 0.5406, y = 0.7458 }
+color = "$texto"
+font = "$fonteRegular"
+size = 0.026
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-e-console"
+kind = "image"
+src = "_inc/v5/consoles/${system}.png"
+fallback = ["system.image"]
+rect = { h = 0.4, w = 0.42, x = 0.75, y = 0.335 }
+anchor = "center"
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 176
+fit = "contain"
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-e-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 240
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-e-topo-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+rotate = 180
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 190
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-e-topo-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+z = 194
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-e-topo-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 196
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-e-faixa-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.925 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 246
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-e-faixa-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+z = 244
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-e-scan"
+kind = "image"
+src = "_inc/imagens/scanlines.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$e-scan_opacity"
+z = 178
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-status-capsula"
+kind = "rect"
+rect = { h = 0.0542, w = 0.2625, x = 0.7175, y = 0.0021 }
+fill = "$placaNome"
+radius = 0.0271
+z = 995
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-status"
+kind = "status"
+rect = { h = 0.0417, w = 0.43, x = 0.55, y = 0.0083 }
+color = "$texto"
+z = 996
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-l-lista-painel"
+kind = "image"
+src = "_inc/v4/painel-lista.png"
+rect = { h = 0.8208, w = 0.4844, x = 0.0156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-ficha-painel_opacity"
+tint = "$e-ficha-painel_tint"
+z = 80
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-l-lista-borda"
+kind = "image"
+src = "_inc/v4/painel-lista-borda.png"
+rect = { h = 0.8208, w = 0.4844, x = 0.0156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-topo-filete_opacity"
+tint = "$e-topo-filete_tint"
+z = 84
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-l-lista-filete"
+kind = "image"
+src = "_inc/v4/filete/${system}.png"
+rect = { h = 0.0063, w = 0.4406, x = 0.0375, y = 0.0917 }
+fit = "stretch"
+z = 88
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-systemlist"
+kind = "list"
+rect = { h = 0.7917, w = 0.4531, x = 0.0313, y = 0.1083 }
+color = "$gamelist_color"
+font = "$fonteMedia"
+gap = 0.0
+radius = 0.012
+row = 0.0625
+scroll = "center"
+selected = { color = "#FFFFFFFF", fill = "$selecao" }
+size = 0.028
+whole_rows = true
+z = 160
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-l-ficha-painel"
+kind = "image"
+src = "_inc/v4/painel-ficha.png"
+rect = { h = 0.8208, w = 0.4688, x = 0.5156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-ficha-painel_opacity"
+tint = "$e-ficha-painel_tint"
+z = 80
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-l-ficha-borda"
+kind = "image"
+src = "_inc/v4/painel-ficha-borda.png"
+rect = { h = 0.8208, w = 0.4688, x = 0.5156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-topo-filete_opacity"
+tint = "$e-topo-filete_tint"
+z = 84
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-l-ficha-filete"
+kind = "image"
+src = "_inc/v4/filete/${system}.png"
+rect = { h = 0.0063, w = 0.425, x = 0.5375, y = 0.0917 }
+fit = "stretch"
+z = 88
+
+[[view.mix-lista-detailed.systems.el]]
+id = "s-l-fio"
+kind = "rect"
+rect = { h = 0.0021, w = 0.42, x = 0.5406, y = 0.7292 }
+fill = "$divisor"
+z = 200
+
+[view.mix-lista-grid]
+name = { en = "List + Grid", pt_BR = "Lista + Grade", es = "Lista + Cuadrícula", ru = "Список + Сетка" }
+base = "grid"
+
+[view.mix-lista-grid.systems]
+remove = ["help", "systemcarousel", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-barra-titulo", "e-sombra-texto", "e-system-name", "e-info-sistema", "e-system-logo", "e-logo-filete", "e-info-icon", "systeminfo", "e-console", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco"]
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-help"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "$help_badge"
+color = "$texto"
+z = 995
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-bg-image"
+kind = "rect"
+fill = "#0C0D14FF"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+opacity = "$bg-image_opacity"
+z = 0
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-e-fundo"
+kind = "image"
+src = ["$e-fundo_src_0", "_inc/fundos-desfocados/${system}.jpg"]
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$bg-image_opacity"
+z = 4
+select = { duration = 0.25 }
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-e-veu"
+kind = "rect"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fill = "$veuJogos"
+opacity = "$veuSis_op"
+z = 24
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-tab-system"
+kind = "image"
+src = "$logoTopo"
+rect = { h = 0.0583, w = 0.3219, x = 0.0375, y = 0.0042 }
+fit = "stretch"
+z = 200
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-e-aba-luz"
+kind = "rect"
+rect = { h = 0.0042, w = 0.3031, x = 0.0563, y = 0.0667 }
+fill = "$acento"
+z = 204
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-e-system-name"
+kind = "image"
+src = "$e-system-name_src"
+rect = { h = 0.0625, w = 0.42, x = 0.5406, y = 0.6125 }
+anchor = "left"
+align = "left"
+tint = "$texto"
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-e-info-sistema"
+kind = "image"
+src = "_inc/sistemas/info/${system}.png"
+rect = { h = 0.0333, w = 0.42, x = 0.5406, y = 0.6667 }
+fit = "contain"
+tint = "$infoSistema"
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+align = "left"
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-systeminfo"
+kind = "text"
+text = "${system.games}"
+rect = { h = 0.0417, w = 0.42, x = 0.5406, y = 0.7458 }
+color = "$texto"
+font = "$fonteRegular"
+size = 0.026
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-e-console"
+kind = "image"
+src = "_inc/v5/consoles/${system}.png"
+fallback = ["system.image"]
+rect = { h = 0.4, w = 0.42, x = 0.75, y = 0.335 }
+anchor = "center"
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 176
+fit = "contain"
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-e-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 240
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-e-topo-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+rotate = 180
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 190
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-e-topo-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+z = 194
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-e-topo-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 196
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-e-faixa-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.925 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 246
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-e-faixa-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+z = 244
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-e-scan"
+kind = "image"
+src = "_inc/imagens/scanlines.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$e-scan_opacity"
+z = 178
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-status-capsula"
+kind = "rect"
+rect = { h = 0.0542, w = 0.2625, x = 0.7175, y = 0.0021 }
+fill = "$placaNome"
+radius = 0.0271
+z = 995
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-status"
+kind = "status"
+rect = { h = 0.0417, w = 0.43, x = 0.55, y = 0.0083 }
+color = "$texto"
+z = 996
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-l-lista-painel"
+kind = "image"
+src = "_inc/v4/painel-lista.png"
+rect = { h = 0.8208, w = 0.4844, x = 0.0156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-ficha-painel_opacity"
+tint = "$e-ficha-painel_tint"
+z = 80
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-l-lista-borda"
+kind = "image"
+src = "_inc/v4/painel-lista-borda.png"
+rect = { h = 0.8208, w = 0.4844, x = 0.0156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-topo-filete_opacity"
+tint = "$e-topo-filete_tint"
+z = 84
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-l-lista-filete"
+kind = "image"
+src = "_inc/v4/filete/${system}.png"
+rect = { h = 0.0063, w = 0.4406, x = 0.0375, y = 0.0917 }
+fit = "stretch"
+z = 88
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-systemlist"
+kind = "list"
+rect = { h = 0.7917, w = 0.4531, x = 0.0313, y = 0.1083 }
+color = "$gamelist_color"
+font = "$fonteMedia"
+gap = 0.0
+radius = 0.012
+row = 0.0625
+scroll = "center"
+selected = { color = "#FFFFFFFF", fill = "$selecao" }
+size = 0.028
+whole_rows = true
+z = 160
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-l-ficha-painel"
+kind = "image"
+src = "_inc/v4/painel-ficha.png"
+rect = { h = 0.8208, w = 0.4688, x = 0.5156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-ficha-painel_opacity"
+tint = "$e-ficha-painel_tint"
+z = 80
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-l-ficha-borda"
+kind = "image"
+src = "_inc/v4/painel-ficha-borda.png"
+rect = { h = 0.8208, w = 0.4688, x = 0.5156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-topo-filete_opacity"
+tint = "$e-topo-filete_tint"
+z = 84
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-l-ficha-filete"
+kind = "image"
+src = "_inc/v4/filete/${system}.png"
+rect = { h = 0.0063, w = 0.425, x = 0.5375, y = 0.0917 }
+fit = "stretch"
+z = 88
+
+[[view.mix-lista-grid.systems.el]]
+id = "s-l-fio"
+kind = "rect"
+rect = { h = 0.0021, w = 0.42, x = 0.5406, y = 0.7292 }
+fill = "$divisor"
+z = 200
+
+[view.mix-lista-vitrine]
+name = { en = "List + Showcase", pt_BR = "Lista + Vitrine", es = "Lista + Vitrina", ru = "Список + Витрина" }
+base = "vitrine"
+
+[view.mix-lista-vitrine.systems]
+remove = ["help", "systemcarousel", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "systeminfo", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "v-faixa", "v-faixa-luz-topo", "v-faixa-luz-base", "v-faixa-brilho-topo", "v-faixa-brilho-base", "v-cartao", "v-placa", "v-placa-brilho-topo", "v-placa-brilho-base", "v-barras-esq", "v-barras-dir", "v-traco-esq", "v-traco-dir", "v-info", "v-info-semano"]
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-help"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "$help_badge"
+color = "$texto"
+z = 995
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-bg-image"
+kind = "rect"
+fill = "#0C0D14FF"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+opacity = "$bg-image_opacity"
+z = 0
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-e-fundo"
+kind = "image"
+src = ["$e-fundo_src_0", "_inc/fundos-desfocados/${system}.jpg"]
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$bg-image_opacity"
+z = 4
+select = { duration = 0.25 }
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-e-veu"
+kind = "rect"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fill = "$veuJogos"
+opacity = "$veuSis_op"
+z = 24
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-tab-system"
+kind = "image"
+src = "$logoTopo"
+rect = { h = 0.0583, w = 0.3219, x = 0.0375, y = 0.0042 }
+fit = "stretch"
+z = 200
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-e-aba-luz"
+kind = "rect"
+rect = { h = 0.0042, w = 0.3031, x = 0.0563, y = 0.0667 }
+fill = "$acento"
+z = 204
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-e-system-name"
+kind = "image"
+src = "$e-system-name_src"
+rect = { h = 0.0625, w = 0.42, x = 0.5406, y = 0.6125 }
+anchor = "left"
+align = "left"
+tint = "$texto"
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-e-info-sistema"
+kind = "image"
+src = "_inc/sistemas/info/${system}.png"
+rect = { h = 0.0333, w = 0.42, x = 0.5406, y = 0.6667 }
+fit = "contain"
+tint = "$infoSistema"
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+align = "left"
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-systeminfo"
+kind = "text"
+text = "${system.games}"
+rect = { h = 0.0417, w = 0.42, x = 0.5406, y = 0.7458 }
+color = "$texto"
+font = "$fonteRegular"
+size = 0.026
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-e-console"
+kind = "image"
+src = "_inc/v5/consoles/${system}.png"
+fallback = ["system.image"]
+rect = { h = 0.4, w = 0.42, x = 0.75, y = 0.335 }
+anchor = "center"
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 176
+fit = "contain"
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-e-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 240
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-e-topo-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+rotate = 180
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 190
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-e-topo-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+z = 194
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-e-topo-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 196
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-e-faixa-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.925 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 246
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-e-faixa-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+z = 244
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-e-scan"
+kind = "image"
+src = "_inc/imagens/scanlines.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$e-scan_opacity"
+z = 178
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-status-capsula"
+kind = "rect"
+rect = { h = 0.0542, w = 0.2625, x = 0.7175, y = 0.0021 }
+fill = "$placaNome"
+radius = 0.0271
+z = 995
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-status"
+kind = "status"
+rect = { h = 0.0417, w = 0.43, x = 0.55, y = 0.0083 }
+color = "$texto"
+z = 996
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-l-lista-painel"
+kind = "image"
+src = "_inc/v4/painel-lista.png"
+rect = { h = 0.8208, w = 0.4844, x = 0.0156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-ficha-painel_opacity"
+tint = "$e-ficha-painel_tint"
+z = 80
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-l-lista-borda"
+kind = "image"
+src = "_inc/v4/painel-lista-borda.png"
+rect = { h = 0.8208, w = 0.4844, x = 0.0156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-topo-filete_opacity"
+tint = "$e-topo-filete_tint"
+z = 84
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-l-lista-filete"
+kind = "image"
+src = "_inc/v4/filete/${system}.png"
+rect = { h = 0.0063, w = 0.4406, x = 0.0375, y = 0.0917 }
+fit = "stretch"
+z = 88
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-systemlist"
+kind = "list"
+rect = { h = 0.7917, w = 0.4531, x = 0.0313, y = 0.1083 }
+color = "$gamelist_color"
+font = "$fonteMedia"
+gap = 0.0
+radius = 0.012
+row = 0.0625
+scroll = "center"
+selected = { color = "#FFFFFFFF", fill = "$selecao" }
+size = 0.028
+whole_rows = true
+z = 160
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-l-ficha-painel"
+kind = "image"
+src = "_inc/v4/painel-ficha.png"
+rect = { h = 0.8208, w = 0.4688, x = 0.5156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-ficha-painel_opacity"
+tint = "$e-ficha-painel_tint"
+z = 80
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-l-ficha-borda"
+kind = "image"
+src = "_inc/v4/painel-ficha-borda.png"
+rect = { h = 0.8208, w = 0.4688, x = 0.5156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-topo-filete_opacity"
+tint = "$e-topo-filete_tint"
+z = 84
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-l-ficha-filete"
+kind = "image"
+src = "_inc/v4/filete/${system}.png"
+rect = { h = 0.0063, w = 0.425, x = 0.5375, y = 0.0917 }
+fit = "stretch"
+z = 88
+
+[[view.mix-lista-vitrine.systems.el]]
+id = "s-l-fio"
+kind = "rect"
+rect = { h = 0.0021, w = 0.42, x = 0.5406, y = 0.7292 }
+fill = "$divisor"
+z = 200
+
+[view.mix-vitrine-detailed]
+name = { en = "Showcase + Detailed", pt_BR = "Vitrine + Detalhada", es = "Vitrina + Detallada", ru = "Витрина + Подробный" }
+base = "detailed"
+
+[view.mix-vitrine-detailed.systems]
+remove = ["help", "systemcarousel", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-barra-titulo", "e-sombra-texto", "e-system-name", "e-info-sistema", "e-system-logo", "e-logo-filete", "e-info-icon", "systeminfo", "e-console", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco"]
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-help"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "$help_badge"
+color = "$texto"
+z = 995
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-systemcarousel"
+kind = "carousel"
+of = "systems"
+axis = "horizontal"
+visible = 5
+rect = { h = 0.4, w = 1.0, x = 0.0, y = 0.25 }
+valign = "middle"
+item = { color = "$texto", font = "$fonteSemi", image = ["_inc/v5/vitrine/${item}.png", "system.image", "system.logo"], size = 0.03, text = "${item.name}", w = 0.13, h = 0.13 }
+loop = true
+opacity = 0.85
+selected = { opacity = 1.0, scale = 2.0, margins = [0.05, 0.05] }
+z = 160
+spacing = 0.2
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-bg-image"
+kind = "rect"
+fill = "#0C0D14FF"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+opacity = "$bg-image_opacity"
+z = 0
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-e-fundo"
+kind = "image"
+src = ["$e-fundo_src_0", "_inc/fundos-desfocados/${system}.jpg"]
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$bg-image_opacity"
+z = 4
+select = { duration = 0.25 }
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-e-veu"
+kind = "rect"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fill = "$veuJogos"
+opacity = "$veuSis_op"
+z = 24
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-tab-system"
+kind = "image"
+src = "$logoTopo"
+rect = { h = 0.0583, w = 0.3219, x = 0.0375, y = 0.0042 }
+fit = "stretch"
+z = 200
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-e-aba-luz"
+kind = "rect"
+rect = { h = 0.0042, w = 0.3031, x = 0.0563, y = 0.0667 }
+fill = "$acento"
+z = 204
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-logo"
+kind = "image"
+src = "_inc/sistemas/${vLogoDir}/${system}.png"
+rect = { h = 0.0833, w = 0.5, x = 0.5, y = 0.6833 }
+anchor = "center"
+fit = "contain"
+fallback_text = { text = "${system.name}", size = 0.045, align = "center" }
+z = 200
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-systeminfo"
+kind = "text"
+text = "${system.games}"
+rect = { h = 0.0375, w = 0.33, x = 0.335, y = 0.7917 }
+color = "$texto"
+font = "$fonteRegular"
+size = 0.026
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+align = "center"
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-e-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 240
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-e-topo-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+rotate = 180
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 190
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-e-topo-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+z = 194
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-e-topo-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 196
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-e-faixa-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.925 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 246
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-e-faixa-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+z = 244
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-e-scan"
+kind = "image"
+src = "_inc/imagens/scanlines.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$e-scan_opacity"
+z = 178
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-status-capsula"
+kind = "rect"
+rect = { h = 0.0542, w = 0.2625, x = 0.7175, y = 0.0021 }
+fill = "$placaNome"
+radius = 0.0271
+z = 995
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-status"
+kind = "status"
+rect = { h = 0.0417, w = 0.43, x = 0.55, y = 0.0083 }
+color = "$texto"
+z = 996
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-faixa"
+kind = "rect"
+rect = { h = 0.1542, w = 1.0, x = 0.0, y = 0.3729 }
+fill = "$vFaixa"
+z = 30
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-faixa-luz-topo"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0167, w = 1.0, x = 0.0, y = 0.3646 }
+fit = "stretch"
+rotate = 180
+z = 34
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-faixa-luz-base"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0167, w = 1.0, x = 0.0, y = 0.5188 }
+fit = "stretch"
+z = 34
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-faixa-brilho-topo"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0167, w = 0.3125, x = 1.0, y = 0.3646 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 36
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-faixa-brilho-base"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0167, w = 0.3125, x = 1.0, y = 0.5188 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 36
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-cartao"
+kind = "image"
+src = "$vCartao"
+rect = { h = 0.2917, w = 0.2906, x = 0.5, y = 0.45 }
+anchor = "center"
+fit = "stretch"
+z = 150
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-placa"
+kind = "frame"
+image = "$vPainel"
+slice = 26
+scale = 0.5
+rect = { h = 0.2417, w = 0.6406, x = 0.1797, y = 0.625 }
+z = 40
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-placa-brilho-topo"
+kind = "image"
+src = "_inc/v21/brilho-placa.png"
+rect = { h = 0.0333, w = 0.5, x = 0.25, y = 0.6083 }
+fit = "stretch"
+z = 42
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-placa-brilho-base"
+kind = "image"
+src = "_inc/v21/brilho-placa.png"
+rect = { h = 0.0333, w = 0.5, x = 0.25, y = 0.85 }
+fit = "stretch"
+z = 42
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-barras-esq"
+kind = "image"
+src = "_inc/v21/barras-esq.png"
+rect = { h = 0.0479, w = 0.0469, x = 0.2016, y = 0.7865 }
+fit = "stretch"
+tint = "$acento"
+z = 200
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-barras-dir"
+kind = "image"
+src = "_inc/v21/barras-dir.png"
+rect = { h = 0.0479, w = 0.0469, x = 0.7516, y = 0.7865 }
+fit = "stretch"
+tint = "$acento"
+z = 200
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-traco-esq"
+kind = "rect"
+rect = { h = 0.0042, w = 0.0703, x = 0.262, y = 0.8083 }
+fill = "$acento"
+z = 200
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-traco-dir"
+kind = "rect"
+rect = { h = 0.0042, w = 0.0703, x = 0.668, y = 0.8083 }
+fill = "$acento"
+z = 200
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-info"
+kind = "text"
+text = "${system.maker} · ${system.year}"
+rect = { h = 0.0333, w = 0.56, x = 0.22, y = 0.7417 }
+align = "center"
+color = "$infoSistema"
+font = "$fonteMedia"
+size = 0.024
+when = { has = "system.maker" }
+z = 200
+opacity = "$vComAno"
+
+[[view.mix-vitrine-detailed.systems.el]]
+id = "s-v-info-semano"
+kind = "text"
+text = "${system.maker}"
+rect = { h = 0.0333, w = 0.56, x = 0.22, y = 0.7417 }
+align = "center"
+color = "$infoSistema"
+font = "$fonteMedia"
+size = 0.024
+when = { has = "system.maker" }
+z = 200
+opacity = "$vSemAno"
+
+[view.mix-vitrine-grid]
+name = { en = "Showcase + Grid", pt_BR = "Vitrine + Grade", es = "Vitrina + Cuadrícula", ru = "Витрина + Сетка" }
+base = "grid"
+
+[view.mix-vitrine-grid.systems]
+remove = ["help", "systemcarousel", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-barra-titulo", "e-sombra-texto", "e-system-name", "e-info-sistema", "e-system-logo", "e-logo-filete", "e-info-icon", "systeminfo", "e-console", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco"]
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-help"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "$help_badge"
+color = "$texto"
+z = 995
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-systemcarousel"
+kind = "carousel"
+of = "systems"
+axis = "horizontal"
+visible = 5
+rect = { h = 0.4, w = 1.0, x = 0.0, y = 0.25 }
+valign = "middle"
+item = { color = "$texto", font = "$fonteSemi", image = ["_inc/v5/vitrine/${item}.png", "system.image", "system.logo"], size = 0.03, text = "${item.name}", w = 0.13, h = 0.13 }
+loop = true
+opacity = 0.85
+selected = { opacity = 1.0, scale = 2.0, margins = [0.05, 0.05] }
+z = 160
+spacing = 0.2
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-bg-image"
+kind = "rect"
+fill = "#0C0D14FF"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+opacity = "$bg-image_opacity"
+z = 0
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-e-fundo"
+kind = "image"
+src = ["$e-fundo_src_0", "_inc/fundos-desfocados/${system}.jpg"]
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$bg-image_opacity"
+z = 4
+select = { duration = 0.25 }
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-e-veu"
+kind = "rect"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fill = "$veuJogos"
+opacity = "$veuSis_op"
+z = 24
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-tab-system"
+kind = "image"
+src = "$logoTopo"
+rect = { h = 0.0583, w = 0.3219, x = 0.0375, y = 0.0042 }
+fit = "stretch"
+z = 200
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-e-aba-luz"
+kind = "rect"
+rect = { h = 0.0042, w = 0.3031, x = 0.0563, y = 0.0667 }
+fill = "$acento"
+z = 204
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-logo"
+kind = "image"
+src = "_inc/sistemas/${vLogoDir}/${system}.png"
+rect = { h = 0.0833, w = 0.5, x = 0.5, y = 0.6833 }
+anchor = "center"
+fit = "contain"
+fallback_text = { text = "${system.name}", size = 0.045, align = "center" }
+z = 200
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-systeminfo"
+kind = "text"
+text = "${system.games}"
+rect = { h = 0.0375, w = 0.33, x = 0.335, y = 0.7917 }
+color = "$texto"
+font = "$fonteRegular"
+size = 0.026
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+align = "center"
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-e-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 240
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-e-topo-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+rotate = 180
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 190
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-e-topo-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+z = 194
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-e-topo-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 196
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-e-faixa-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.925 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 246
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-e-faixa-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+z = 244
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-e-scan"
+kind = "image"
+src = "_inc/imagens/scanlines.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$e-scan_opacity"
+z = 178
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-status-capsula"
+kind = "rect"
+rect = { h = 0.0542, w = 0.2625, x = 0.7175, y = 0.0021 }
+fill = "$placaNome"
+radius = 0.0271
+z = 995
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-status"
+kind = "status"
+rect = { h = 0.0417, w = 0.43, x = 0.55, y = 0.0083 }
+color = "$texto"
+z = 996
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-faixa"
+kind = "rect"
+rect = { h = 0.1542, w = 1.0, x = 0.0, y = 0.3729 }
+fill = "$vFaixa"
+z = 30
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-faixa-luz-topo"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0167, w = 1.0, x = 0.0, y = 0.3646 }
+fit = "stretch"
+rotate = 180
+z = 34
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-faixa-luz-base"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0167, w = 1.0, x = 0.0, y = 0.5188 }
+fit = "stretch"
+z = 34
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-faixa-brilho-topo"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0167, w = 0.3125, x = 1.0, y = 0.3646 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 36
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-faixa-brilho-base"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0167, w = 0.3125, x = 1.0, y = 0.5188 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 36
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-cartao"
+kind = "image"
+src = "$vCartao"
+rect = { h = 0.2917, w = 0.2906, x = 0.5, y = 0.45 }
+anchor = "center"
+fit = "stretch"
+z = 150
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-placa"
+kind = "frame"
+image = "$vPainel"
+slice = 26
+scale = 0.5
+rect = { h = 0.2417, w = 0.6406, x = 0.1797, y = 0.625 }
+z = 40
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-placa-brilho-topo"
+kind = "image"
+src = "_inc/v21/brilho-placa.png"
+rect = { h = 0.0333, w = 0.5, x = 0.25, y = 0.6083 }
+fit = "stretch"
+z = 42
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-placa-brilho-base"
+kind = "image"
+src = "_inc/v21/brilho-placa.png"
+rect = { h = 0.0333, w = 0.5, x = 0.25, y = 0.85 }
+fit = "stretch"
+z = 42
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-barras-esq"
+kind = "image"
+src = "_inc/v21/barras-esq.png"
+rect = { h = 0.0479, w = 0.0469, x = 0.2016, y = 0.7865 }
+fit = "stretch"
+tint = "$acento"
+z = 200
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-barras-dir"
+kind = "image"
+src = "_inc/v21/barras-dir.png"
+rect = { h = 0.0479, w = 0.0469, x = 0.7516, y = 0.7865 }
+fit = "stretch"
+tint = "$acento"
+z = 200
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-traco-esq"
+kind = "rect"
+rect = { h = 0.0042, w = 0.0703, x = 0.262, y = 0.8083 }
+fill = "$acento"
+z = 200
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-traco-dir"
+kind = "rect"
+rect = { h = 0.0042, w = 0.0703, x = 0.668, y = 0.8083 }
+fill = "$acento"
+z = 200
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-info"
+kind = "text"
+text = "${system.maker} · ${system.year}"
+rect = { h = 0.0333, w = 0.56, x = 0.22, y = 0.7417 }
+align = "center"
+color = "$infoSistema"
+font = "$fonteMedia"
+size = 0.024
+when = { has = "system.maker" }
+z = 200
+opacity = "$vComAno"
+
+[[view.mix-vitrine-grid.systems.el]]
+id = "s-v-info-semano"
+kind = "text"
+text = "${system.maker}"
+rect = { h = 0.0333, w = 0.56, x = 0.22, y = 0.7417 }
+align = "center"
+color = "$infoSistema"
+font = "$fonteMedia"
+size = 0.024
+when = { has = "system.maker" }
+z = 200
+opacity = "$vSemAno"
+
+[view.mix-vitrine-lista]
+name = { en = "Showcase + List", pt_BR = "Vitrine + Lista", es = "Vitrina + Lista", ru = "Витрина + Список" }
+base = "lista"
+
+[view.mix-vitrine-lista.systems]
+remove = ["help", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "e-info-sistema", "systeminfo", "e-console", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "l-lista-painel", "l-lista-borda", "l-lista-filete", "systemlist", "l-ficha-painel", "l-ficha-borda", "l-ficha-filete", "l-fio", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco"]
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-help"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "$help_badge"
+color = "$texto"
+z = 995
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-systemcarousel"
+kind = "carousel"
+of = "systems"
+axis = "horizontal"
+visible = 5
+rect = { h = 0.4, w = 1.0, x = 0.0, y = 0.25 }
+valign = "middle"
+item = { color = "$texto", font = "$fonteSemi", image = ["_inc/v5/vitrine/${item}.png", "system.image", "system.logo"], size = 0.03, text = "${item.name}", w = 0.13, h = 0.13 }
+loop = true
+opacity = 0.85
+selected = { opacity = 1.0, scale = 2.0, margins = [0.05, 0.05] }
+z = 160
+spacing = 0.2
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-bg-image"
+kind = "rect"
+fill = "#0C0D14FF"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+opacity = "$bg-image_opacity"
+z = 0
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-e-fundo"
+kind = "image"
+src = ["$e-fundo_src_0", "_inc/fundos-desfocados/${system}.jpg"]
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$bg-image_opacity"
+z = 4
+select = { duration = 0.25 }
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-e-veu"
+kind = "rect"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fill = "$veuJogos"
+opacity = "$veuSis_op"
+z = 24
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-tab-system"
+kind = "image"
+src = "$logoTopo"
+rect = { h = 0.0583, w = 0.3219, x = 0.0375, y = 0.0042 }
+fit = "stretch"
+z = 200
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-e-aba-luz"
+kind = "rect"
+rect = { h = 0.0042, w = 0.3031, x = 0.0563, y = 0.0667 }
+fill = "$acento"
+z = 204
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-logo"
+kind = "image"
+src = "_inc/sistemas/${vLogoDir}/${system}.png"
+rect = { h = 0.0833, w = 0.5, x = 0.5, y = 0.6833 }
+anchor = "center"
+fit = "contain"
+fallback_text = { text = "${system.name}", size = 0.045, align = "center" }
+z = 200
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-systeminfo"
+kind = "text"
+text = "${system.games}"
+rect = { h = 0.0375, w = 0.33, x = 0.335, y = 0.7917 }
+color = "$texto"
+font = "$fonteRegular"
+size = 0.026
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+align = "center"
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-e-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 240
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-e-topo-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+rotate = 180
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 190
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-e-topo-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+z = 194
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-e-topo-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 196
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-e-faixa-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.925 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 246
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-e-faixa-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+z = 244
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-e-scan"
+kind = "image"
+src = "_inc/imagens/scanlines.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$e-scan_opacity"
+z = 178
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-status-capsula"
+kind = "rect"
+rect = { h = 0.0542, w = 0.2625, x = 0.7175, y = 0.0021 }
+fill = "$placaNome"
+radius = 0.0271
+z = 995
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-status"
+kind = "status"
+rect = { h = 0.0417, w = 0.43, x = 0.55, y = 0.0083 }
+color = "$texto"
+z = 996
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-faixa"
+kind = "rect"
+rect = { h = 0.1542, w = 1.0, x = 0.0, y = 0.3729 }
+fill = "$vFaixa"
+z = 30
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-faixa-luz-topo"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0167, w = 1.0, x = 0.0, y = 0.3646 }
+fit = "stretch"
+rotate = 180
+z = 34
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-faixa-luz-base"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0167, w = 1.0, x = 0.0, y = 0.5188 }
+fit = "stretch"
+z = 34
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-faixa-brilho-topo"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0167, w = 0.3125, x = 1.0, y = 0.3646 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 36
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-faixa-brilho-base"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0167, w = 0.3125, x = 1.0, y = 0.5188 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 36
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-cartao"
+kind = "image"
+src = "$vCartao"
+rect = { h = 0.2917, w = 0.2906, x = 0.5, y = 0.45 }
+anchor = "center"
+fit = "stretch"
+z = 150
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-placa"
+kind = "frame"
+image = "$vPainel"
+slice = 26
+scale = 0.5
+rect = { h = 0.2417, w = 0.6406, x = 0.1797, y = 0.625 }
+z = 40
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-placa-brilho-topo"
+kind = "image"
+src = "_inc/v21/brilho-placa.png"
+rect = { h = 0.0333, w = 0.5, x = 0.25, y = 0.6083 }
+fit = "stretch"
+z = 42
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-placa-brilho-base"
+kind = "image"
+src = "_inc/v21/brilho-placa.png"
+rect = { h = 0.0333, w = 0.5, x = 0.25, y = 0.85 }
+fit = "stretch"
+z = 42
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-barras-esq"
+kind = "image"
+src = "_inc/v21/barras-esq.png"
+rect = { h = 0.0479, w = 0.0469, x = 0.2016, y = 0.7865 }
+fit = "stretch"
+tint = "$acento"
+z = 200
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-barras-dir"
+kind = "image"
+src = "_inc/v21/barras-dir.png"
+rect = { h = 0.0479, w = 0.0469, x = 0.7516, y = 0.7865 }
+fit = "stretch"
+tint = "$acento"
+z = 200
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-traco-esq"
+kind = "rect"
+rect = { h = 0.0042, w = 0.0703, x = 0.262, y = 0.8083 }
+fill = "$acento"
+z = 200
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-traco-dir"
+kind = "rect"
+rect = { h = 0.0042, w = 0.0703, x = 0.668, y = 0.8083 }
+fill = "$acento"
+z = 200
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-info"
+kind = "text"
+text = "${system.maker} · ${system.year}"
+rect = { h = 0.0333, w = 0.56, x = 0.22, y = 0.7417 }
+align = "center"
+color = "$infoSistema"
+font = "$fonteMedia"
+size = 0.024
+when = { has = "system.maker" }
+z = 200
+opacity = "$vComAno"
+
+[[view.mix-vitrine-lista.systems.el]]
+id = "s-v-info-semano"
+kind = "text"
+text = "${system.maker}"
+rect = { h = 0.0333, w = 0.56, x = 0.22, y = 0.7417 }
+align = "center"
+color = "$infoSistema"
+font = "$fonteMedia"
+size = 0.024
+when = { has = "system.maker" }
+z = 200
+opacity = "$vSemAno"

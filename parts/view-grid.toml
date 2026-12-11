@@ -1,0 +1,690 @@
+[view.grid]
+name = { en = "Grid", pt_BR = "Grade", es = "Cuadrícula", ru = "Сетка" }
+
+[[view.grid.systems.el]]
+id = "help"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "$help_badge"
+color = "$texto"
+z = 995
+
+[[view.grid.systems.el]]
+id = "systemcarousel"
+kind = "carousel"
+of = "systems"
+axis = "horizontal"
+visible = 15
+rect = { h = "$systemcarousel_rect_h", w = "$systemcarousel_rect_w", x = "$systemcarousel_rect_x", y = 0.1 }
+valign = "top"
+item = { color = "$texto", font = "$fonteSemi", h = 0.2208, image = ["$systemcarousel_item_image_0", "$systemcarousel_item_image_1", "system.image"], size = 0.03, text = "${item.name}", w = 0.125 }
+loop = true
+opacity = 0.5
+selected = { opacity = 1.0, scale = "$systemcarousel_selected_scale", frame = { color = "$anelCor", width = 0.005, radius = 0.015 } }
+z = 160
+
+[[view.grid.systems.el]]
+id = "bg-image"
+kind = "rect"
+fill = "#0C0D14FF"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+opacity = "$bg-image_opacity"
+z = 0
+
+[[view.grid.systems.el]]
+id = "e-fundo"
+kind = "image"
+src = ["$e-fundo_src_0", "_inc/fundos-desfocados/${system}.jpg"]
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$bg-image_opacity"
+z = 4
+select = { duration = 0.25 }
+
+[[view.grid.systems.el]]
+id = "e-veu"
+kind = "rect"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fill = "$veuJogos"
+opacity = "$veuSis_op"
+z = 24
+
+[[view.grid.systems.el]]
+id = "tab-system"
+kind = "image"
+src = "$logoTopo"
+rect = { h = 0.0583, w = 0.3219, x = 0.0375, y = 0.0042 }
+fit = "stretch"
+z = 200
+
+[[view.grid.systems.el]]
+id = "e-aba-luz"
+kind = "rect"
+rect = { h = 0.0042, w = 0.3031, x = 0.0563, y = 0.0667 }
+fill = "$acento"
+z = 204
+
+[[view.grid.systems.el]]
+id = "e-barra-titulo"
+kind = "rect"
+rect = { h = 0.0458, w = 0.0047, x = "$e-barra-titulo_rect_x", y = "$e-barra-titulo_rect_y" }
+fill = "$acento"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.grid.systems.el]]
+id = "e-sombra-texto"
+kind = "image"
+src = "_inc/imagens/sombra-titulo.png"
+rect = { h = 0.18, w = 1.0, x = 0.0, y = 0.315 }
+fit = "stretch"
+opacity = "$sombraTexto_op"
+z = 26
+
+[[view.grid.systems.el]]
+id = "e-system-name"
+kind = "image"
+src = "$e-system-name_src"
+rect = { h = 0.0679, w = "$e-system-name_rect_w", x = "$e-system-name_rect_x", y = "$e-system-name_rect_y" }
+anchor = "left"
+align = "left"
+tint = "$texto"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.grid.systems.el]]
+id = "e-info-sistema"
+kind = "image"
+src = "_inc/sistemas/info/${system}.png"
+rect = { h = 0.0333, w = 0.5938, x = "$e-info-sistema_rect_x", y = "$e-info-sistema_rect_y" }
+fit = "stretch"
+tint = "$infoSistema"
+enter = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+select = { from = "left", distance = 0.2, duration = 0.45, ease = "out", fade = false }
+z = 155
+
+[[view.grid.systems.el]]
+id = "e-system-logo"
+kind = "image"
+src = "_inc/sistemas/logos-faixa/${system}.png"
+rect = { h = 0.1333, w = 0.35, x = 0.0344, y = 0.6417 }
+fit = "contain"
+align = "left"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 180
+
+[[view.grid.systems.el]]
+id = "e-logo-filete"
+kind = "image"
+src = "_inc/v5/filete.png"
+rect = { h = 0.0021, w = 0.3125, x = 0.0375, y = 0.7854 }
+fit = "stretch"
+opacity = 0.16
+tint = "#FFFFFFFF"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.grid.systems.el]]
+id = "e-info-icon"
+kind = "image"
+src = "_inc/v5/icone-jogos.png"
+rect = { h = 0.025, w = 0.025, x = 0.0375, y = 0.8208 }
+anchor = "left"
+align = "left"
+tint = "$infoFaixa"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.grid.systems.el]]
+id = "systeminfo"
+kind = "text"
+text = "${system.games.full}"
+rect = { h = 0.0417, w = 0.3, x = 0.0719, y = 0.8 }
+color = "$infoFaixa"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+font = "$fonteRegular"
+size = 0.024
+z = 200
+
+[[view.grid.systems.el]]
+id = "e-console"
+kind = "image"
+src = "_inc/v5/consoles/${system}.png"
+fallback = ["system.image"]
+rect = { h = 0.4375, w = 0.4219, x = 0.7719, y = 0.9042 }
+anchor = "bottom"
+enter = { from = "right", distance = 0.5, duration = 0.4, delay = 0.06, ease = "out" }
+select = { from = "right", distance = 0.5, duration = 0.4, delay = 0.06, ease = "out" }
+z = 176
+
+[[view.grid.systems.el]]
+id = "e-faixa-sis"
+kind = "rect"
+rect = { h = 0.26, w = 1.0, x = 0.0, y = 0.62 }
+fill = "$faixaSis"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 170
+
+[[view.grid.systems.el]]
+id = "e-faixa-sis-fio"
+kind = "rect"
+rect = { h = 0.0021, w = 1.0, x = 0.0, y = 0.62 }
+fill = "#FFFFFF2E"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 171
+
+[[view.grid.systems.el]]
+id = "e-posicao"
+kind = "text"
+text = "${list.index} / ${list.total}"
+rect = { h = 0.0417, w = 0.15, x = 0.38, y = 0.8 }
+color = "$posFaixa"
+font = "$fonteRegular"
+size = 0.022
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 200
+
+[[view.grid.systems.el]]
+id = "e-placa-nome"
+kind = "rect"
+rect = { h = "$e-placa_rect_h", w = "$e-placa_rect_w", x = "$e-placa_rect_x", y = "$e-placa_rect_y" }
+fill = "$placaNome"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "out", fade = false }
+z = 150
+
+[[view.grid.systems.el]]
+id = "e-vidro-foco"
+kind = "panel"
+style = "glass"
+rect = { h = "$e-anel_rect_h", w = "$e-anel_rect_w", x = "$e-anel_rect_x", y = 0.0979 }
+radius = 0.03
+z = 150
+# v24.8: some na troca de sistema e reaparece quando o card novo assenta (sem "card fantasma")
+select = { duration = 0.3, delay = 0.2, ease = "out" }
+
+[[view.grid.systems.el]]
+id = "e-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 240
+
+[[view.grid.systems.el]]
+id = "e-topo-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+rotate = 180
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 190
+
+[[view.grid.systems.el]]
+id = "e-topo-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+z = 194
+
+[[view.grid.systems.el]]
+id = "e-topo-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 196
+
+[[view.grid.systems.el]]
+id = "e-faixa-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.925 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 246
+
+[[view.grid.systems.el]]
+id = "e-faixa-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+z = 244
+
+[[view.grid.systems.el]]
+id = "e-scan"
+kind = "image"
+src = "_inc/imagens/scanlines.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$e-scan_opacity"
+z = 178
+
+[[view.grid.systems.el]]
+id = "status-capsula"
+kind = "rect"
+rect = { h = 0.0542, w = 0.2625, x = 0.7175, y = 0.0021 }
+fill = "$placaNome"
+radius = 0.0271
+z = 995
+
+[[view.grid.systems.el]]
+id = "status"
+kind = "status"
+rect = { h = 0.0417, w = 0.43, x = 0.55, y = 0.0083 }
+color = "$texto"
+z = 996
+
+[[view.grid.games.el]]
+id = "help"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "$help_badge"
+color = "$texto"
+z = 995
+
+[[view.grid.games.el]]
+id = "logo"
+kind = "image"
+src = "$e-system-logo_src"
+rect = { h = 0.0583, w = 0.2344, x = 0.0219, y = 0.0417 }
+anchor = "left"
+align = "left"
+z = 200
+
+[[view.grid.games.el]]
+id = "gamegrid"
+kind = "grid"
+of = "games"
+columns = "$gradeCols"
+rows = "$gradeRows"
+rect = { h = "$gradeH", w = 0.8438, x = 0.0781, y = 0.1042 }
+item = { fill = "$placa", image = ["game.cover", "game.screenshot", "_inc/imagens/jogo-padrao.png"] }
+loop = false
+selected = { frame = { color = "$selecao", radius = 0.012, width = 0.00625 }, opacity = 1.0, scale = 1.07 }
+spacing = 0.025
+z = 160
+
+[[view.grid.games.el]]
+id = "md-name"
+kind = "text"
+text = "${game.name}"
+rect = { h = 0.0542, w = 0.925, x = 0.0375, y = 0.6958 }
+color = "$md-name_color"
+font = "$fonteSemi"
+size = 0.0333
+opacity = "$gradeFicha_op"
+z = 200
+
+[[view.grid.games.el]]
+id = "md-rating"
+kind = "rating"
+rect = { h = 0.0312, w = "$md-rating_rect_w_2", x = 0.0375, y = 0.7625 }
+color = "$estrela"
+empty = "$e-topo-filete_tint"
+empty_opacity = 0.21961
+size = 0.0312
+spacing = 0.0
+star = "_inc/v4/estrela.png"
+opacity = "$gradeFicha_op"
+z = 200
+
+[[view.grid.games.el]]
+id = "md-genre"
+kind = "text"
+text = "${game.genre}"
+rect = { h = 0.0417, w = 0.3125, x = 0.1812, y = 0.7562 }
+color = "$md-name_color"
+font = "$fonteMedia"
+size = 0.026
+opacity = "$gradeFicha_op"
+z = 200
+
+[[view.grid.games.el]]
+id = "md-releasedate"
+kind = "text"
+text = "${game.year}"
+rect = { h = 0.0417, w = 0.1875, x = 0.5, y = 0.7562 }
+color = "$md-name_color"
+font = "$fonteMedia"
+size = 0.026
+opacity = "$gradeFicha_op"
+z = 200
+
+[[view.grid.games.el]]
+id = "md-players"
+kind = "text"
+text = "${game.players}"
+rect = { h = 0.0417, w = 0.1531, x = 0.8094, y = 0.7562 }
+color = "$md-name_color"
+font = "$fonteMedia"
+size = 0.026
+opacity = "$gradeFicha_op"
+z = 200
+
+[[view.grid.games.el]]
+id = "md-description"
+kind = "text"
+text = "${game.description}"
+rect = { h = 0.0833, w = 0.925, x = 0.0375, y = 0.8125 }
+color = "$md-name_color"
+font = "$fonteMedia"
+size = 0.025
+wrap = true
+opacity = "$gradeFicha_op"
+z = 200
+
+[[view.grid.games.el]]
+id = "bg-image"
+kind = "image"
+src = "_inc/fundos-desfocados/_padrao.jpg"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+z = 0
+
+[[view.grid.games.el]]
+id = "e-fundo"
+kind = "image"
+src = ["$e-fundo_src_0", "_inc/fundos-desfocados/${system}.jpg"]
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+z = 4
+
+[[view.grid.games.el]]
+id = "e-cab-feixe"
+kind = "image"
+src = "_inc/v4/feixe/${system}.png"
+rect = { h = 0.625, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+z = 32
+
+[[view.grid.games.el]]
+id = "e-cab-filete"
+kind = "image"
+src = "_inc/v4/filete-cabecalho.png"
+rect = { h = 0.0021, w = 1.0, x = 0.0, y = 0.0833 }
+fit = "stretch"
+opacity = "$e-topo-filete_opacity"
+tint = "$e-topo-filete_tint"
+z = 40
+
+[[view.grid.games.el]]
+id = "e-cab-sep"
+kind = "rect"
+rect = { h = 0.05, w = 0.0016, x = 0.2719, y = 0.0167 }
+fill = "$divisor"
+z = 200
+
+[[view.grid.games.el]]
+id = "e-cab-nome"
+kind = "image"
+src = "$e-system-name_src"
+rect = { h = 0.0384, w = 0.3844, x = 0.2875, y = 0.0417 }
+anchor = "left"
+align = "left"
+tint = "$texto"
+z = 200
+
+[[view.grid.games.el]]
+id = "e-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 240
+
+[[view.grid.games.el]]
+id = "e-topo-faixa"
+kind = "image"
+src = "_inc/v4/faixa.png"
+rect = { h = 0.075, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+rotate = 180
+opacity = "$e-faixa_opacity"
+tint = "$e-faixa_tint"
+z = 190
+
+[[view.grid.games.el]]
+id = "e-topo-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+z = 194
+
+[[view.grid.games.el]]
+id = "e-topo-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.0521 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 196
+
+[[view.grid.games.el]]
+id = "e-faixa-brilho"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0229, w = 0.3125, x = 1.0, y = 0.925 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 246
+
+[[view.grid.games.el]]
+id = "e-faixa-luz"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0229, w = 1.0, x = 0.0, y = 0.925 }
+fit = "stretch"
+z = 244
+
+[[view.grid.games.el]]
+id = "e-veu"
+kind = "rect"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fill = "$veuJogos"
+z = 20
+
+[[view.grid.games.el]]
+id = "e-grade-painel"
+kind = "image"
+src = "_inc/v4/painel-grade.png"
+rect = { h = 0.2333, w = 0.9688, x = 0.0156, y = 0.6792 }
+fit = "stretch"
+opacity = "$gradePainel_op"
+tint = "$e-ficha-painel_tint"
+z = 80
+
+[[view.grid.games.el]]
+id = "e-grade-borda"
+kind = "image"
+src = "_inc/v4/painel-grade-borda.png"
+rect = { h = 0.2333, w = 0.9688, x = 0.0156, y = 0.6792 }
+fit = "stretch"
+opacity = "$gradeBorda_op"
+tint = "$e-topo-filete_tint"
+z = 84
+
+[[view.grid.games.el]]
+id = "e-grade-filete"
+kind = "image"
+src = "_inc/v4/filete/${system}.png"
+rect = { h = 0.0063, w = 0.925, x = 0.0375, y = 0.6792 }
+fit = "stretch"
+opacity = "$gradeFicha_op"
+z = 88
+
+[[view.grid.games.el]]
+id = "e-rot-jog"
+kind = "text"
+text = "Jogadores"
+rect = { h = 0.0417, w = 0.1156, x = 0.6937, y = 0.7562 }
+color = "$textoSuave"
+font = "$fonteRegular"
+size = 0.025
+opacity = "$gradeFicha_op"
+z = 200
+
+[[view.grid.games.el]]
+id = "e-scan"
+kind = "image"
+src = "_inc/imagens/scanlines.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$e-scan_opacity"
+z = 28
+
+[[view.grid.games.el]]
+id = "status-capsula"
+kind = "rect"
+rect = { h = 0.0542, w = 0.2625, x = 0.6188, y = 0.0021 }
+fill = "$placaNome"
+radius = 0.0271
+z = 995
+
+[[view.grid.games.el]]
+id = "status"
+kind = "status"
+rect = { h = 0.0417, w = 0.3, x = 0.5813, y = 0.0083 }
+color = "$texto"
+z = 996
+
+# Detalhes (v18): painel do tema na cor da paleta, capa à esquerda, ficha e descrição à direita, botões embaixo.
+[view.grid.details]
+base = "games"
+remove = ["gamegrid", "e-grade-painel", "e-grade-borda", "e-grade-filete"]
+
+[[view.grid.details.el]]
+id = "d-painel"
+kind = "image"
+src = "_inc/v4/painel-ficha.png"
+rect = { h = 0.8208, w = 0.9688, x = 0.0156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-ficha-painel_opacity"
+tint = "$e-ficha-painel_tint"
+z = 80
+
+[[view.grid.details.el]]
+id = "d-borda"
+kind = "image"
+src = "_inc/v4/painel-ficha-borda.png"
+rect = { h = 0.8208, w = 0.9688, x = 0.0156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-topo-filete_opacity"
+tint = "$e-topo-filete_tint"
+z = 84
+
+[[view.grid.details.el]]
+id = "d-filete"
+kind = "image"
+src = "_inc/v4/filete/${system}.png"
+rect = { h = 0.0063, w = 0.925, x = 0.0375, y = 0.0917 }
+fit = "stretch"
+z = 88
+
+[[view.grid.details.el]]
+id = "capa"
+kind = "image"
+src = ["game.cover", "game.screenshot"]
+rect = { h = 0.66, w = 0.36, x = 0.2156, y = 0.4458 }
+anchor = "center"
+fit = "contain"
+radius = 0.01
+z = 140
+
+[[view.grid.details.el]]
+id = "md-name"
+rect = { h = 0.0625, w = 0.5375, x = 0.4219, y = 0.1125 }
+opacity = 1.0
+size = 0.0333
+
+[[view.grid.details.el]]
+id = "md-rating"
+rect = { h = 0.0312, w = "$md-rating_rect_w_2", x = 0.4219, y = 0.1833 }
+opacity = 1.0
+
+[[view.grid.details.el]]
+id = "md-genre"
+rect = { h = 0.0417, w = 0.3, x = 0.5656, y = 0.1771 }
+opacity = 1.0
+
+[[view.grid.details.el]]
+id = "d-rot-ano"
+kind = "text"
+text = "Ano"
+rect = { h = 0.0417, w = 0.08, x = 0.4219, y = 0.2292 }
+color = "$textoSuave"
+font = "$fonteRegular"
+size = 0.025
+z = 200
+
+[[view.grid.details.el]]
+id = "md-releasedate"
+rect = { h = 0.0417, w = 0.1, x = 0.5, y = 0.2292 }
+opacity = 1.0
+
+[[view.grid.details.el]]
+id = "e-rot-jog"
+rect = { h = 0.0417, w = 0.1156, x = 0.6156, y = 0.2292 }
+opacity = 1.0
+
+[[view.grid.details.el]]
+id = "md-players"
+rect = { h = 0.0417, w = 0.2281, x = 0.7313, y = 0.2292 }
+opacity = 1.0
+
+[[view.grid.details.el]]
+id = "d-fio"
+kind = "rect"
+rect = { h = 0.0021, w = 0.5375, x = 0.4219, y = 0.2875 }
+fill = "$divisor"
+z = 200
+
+[[view.grid.details.el]]
+id = "md-description"
+rect = { h = 0.4917, w = 0.5375, x = 0.4219, y = 0.3042 }
+opacity = 1.0
+size = 0.026
+long_text = "scroll"
+
+[[view.grid.details.el]]
+id = "botoes"
+kind = "actions"
+rect = { h = 0.0708, w = 0.925, x = 0.0375, y = 0.8167 }
+color = "$texto"
+fill = "$placa"
+selected_color = "#FFFFFFFF"
+selected_fill = "$selecao"
+z = 900

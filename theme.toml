@@ -1,0 +1,69 @@
+# Midnight Station 1.0.0 para o archr-launcher. Créditos e licenças: CREDITOS.md e LICENSE.
+include = ["parts/vars.toml", "parts/options.toml", "parts/view-detailed.toml", "parts/view-grid.toml", "parts/view-lista-vitrine.toml", "parts/view-combinadas.toml"]
+name = "Midnight Station"
+default_view = "detailed"
+description = { en = "Dark neon theme for the R36S: console photos, redrawn logos, original music and sounds, 4 views and 12 options.", pt_BR = "Tema escuro com neon para o R36S: fotos de consoles, logos refeitos, músicas e sons próprios, 4 visualizações e 12 opções.", es = "Tema oscuro con neón para la R36S: fotos de consolas, logos rehechos, música y sonidos propios, 4 vistas y 12 opciones.", ru = "Тёмная неоновая тема для R36S: фото консолей, новые логотипы, своя музыка и звуки, 4 вида и 12 настроек." }
+author = "0xMarduk"
+version = "1.0.0"
+min_launcher = "0.7.1"
+license = "CC BY-SA 4.0"
+# v24.1: vidro do painel atrás do cartão em foco (item 4)
+glass = { fill = "#FFFFFF14", border = "#FFFFFF40", highlight = "#FFFFFF66", blur = 0.03 }
+accent = "$selecao"
+accent_text = "#FFFFFFFF"
+background = "#000000"
+font = "$fonteMedia"
+font_semibold = "$fonteSemi"
+sounds = { boot = "sounds/boot.ogg", move = "sounds/move.ogg", page = "sounds/page.ogg", select = "sounds/select.ogg", back = "sounds/back.ogg", launch = "sounds/launch.ogg", menu_open = "sounds/menu_open.ogg", menu_close = "sounds/menu_close.ogg", toggle = "sounds/toggle.ogg", error = "sounds/error.ogg", notice = "sounds/notice.ogg", favorite = "sounds/favorite.ogg" }
+# v17: as telas fixas do Launcher (Menu Start, Configurações...) têm fundo escuro nas duas paletas: texto claro fixo
+text = "#E6E8F0FF"
+music = "$musica"
+# v24.5: sem sombra no item em foco do Menu Start e das telas fixas
+shadow = "none"
+# v24.5: movimento com mola (assenta em ~0,35 s sem passar do ponto)
+motion = "spring"
+
+# v24.5: Menu Start como central de controle (blocos de vidro, atalhos redondos, Desligar em vermelho)
+[start]
+style = "control"
+
+# v24.5: Configurações com barra lateral, ícones em quadrados coloridos e linhas em grupos
+[settings]
+layout = "sidebar"
+icon = "tile"
+groups = "inset"
+title = "below"
+
+# v24.5: dicas numa cápsula (telas fixas) e relógio/bateria numa pílula com a hora em seminegrito
+[hints]
+style = "capsule"
+position = "right"
+lit = true
+
+[status]
+# hora em seminegrito; o tema desenha a cápsula (cor das faixas) atrás do status nas telas livres
+clock = "text"
+
+# v24.5: indicador de volume e brilho em cápsula de vidro, nível roxo, à direita
+[osd]
+style = "capsule"
+position = "right"
+fill = "#5B4FD0"
+
+# v24.5: perguntas em painel de vidro, com ícone de alerta e botões lado a lado
+[dialog]
+width = 0.625
+radius = 0.054
+icon = true
+buttons = "row"
+style = "glass"
+
+# v24.5: menu do Y em cartão de vidro (Jogar/Favorito/Detalhes no topo), centralizado
+[menu]
+style = "context"
+anchor = "center"
+width = 0.625
+
+# v24.5: Conquistas, Saves, Capturas e Busca com "‹ <jogo>" numa cápsula e o título grande
+[header]
+style = "capsule"

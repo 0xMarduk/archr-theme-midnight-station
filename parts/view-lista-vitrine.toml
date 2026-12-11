@@ -1,0 +1,524 @@
+# v18: as visualizações "Lista" e "Vitrine" do Launcher (antes herdadas do tema padrão) no estilo do Midnight Station.
+# As duas partem da "detailed" (fundo, barras neon, cabeçalho, véu, scanlines, opções) e trocam só o miolo.
+
+# ---------------------------------------------------------------- LISTA
+[view.lista]
+name = { en = "List", pt_BR = "Lista", es = "Lista", ru = "Список" }
+base = "detailed"
+
+[view.lista.systems]
+remove = ["e-system-name", "systemcarousel", "e-barra-titulo", "e-sombra-texto", "e-system-logo", "e-logo-filete", "e-info-icon", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco"]
+
+[[view.lista.systems.el]]
+id = "l-lista-painel"
+kind = "image"
+src = "_inc/v4/painel-lista.png"
+rect = { h = 0.8208, w = 0.4844, x = 0.0156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-ficha-painel_opacity"
+tint = "$e-ficha-painel_tint"
+z = 80
+
+[[view.lista.systems.el]]
+id = "l-lista-borda"
+kind = "image"
+src = "_inc/v4/painel-lista-borda.png"
+rect = { h = 0.8208, w = 0.4844, x = 0.0156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-topo-filete_opacity"
+tint = "$e-topo-filete_tint"
+z = 84
+
+[[view.lista.systems.el]]
+id = "l-lista-filete"
+kind = "image"
+src = "_inc/v4/filete/${system}.png"
+rect = { h = 0.0063, w = 0.4406, x = 0.0375, y = 0.0917 }
+fit = "stretch"
+z = 88
+
+[[view.lista.systems.el]]
+id = "systemlist"
+kind = "list"
+rect = { h = 0.7917, w = 0.4531, x = 0.0313, y = 0.1083 }
+color = "$gamelist_color"
+font = "$fonteMedia"
+gap = 0.0
+radius = 0.012
+row = 0.0625
+scroll = "center"
+selected = { color = "#FFFFFFFF", fill = "$selecao" }
+size = 0.028
+whole_rows = true
+z = 160
+
+[[view.lista.systems.el]]
+id = "l-ficha-painel"
+kind = "image"
+src = "_inc/v4/painel-ficha.png"
+rect = { h = 0.8208, w = 0.4688, x = 0.5156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-ficha-painel_opacity"
+tint = "$e-ficha-painel_tint"
+z = 80
+
+[[view.lista.systems.el]]
+id = "l-ficha-borda"
+kind = "image"
+src = "_inc/v4/painel-ficha-borda.png"
+rect = { h = 0.8208, w = 0.4688, x = 0.5156, y = 0.0917 }
+fit = "stretch"
+opacity = "$e-topo-filete_opacity"
+tint = "$e-topo-filete_tint"
+z = 84
+
+[[view.lista.systems.el]]
+id = "l-ficha-filete"
+kind = "image"
+src = "_inc/v4/filete/${system}.png"
+rect = { h = 0.0063, w = 0.425, x = 0.5375, y = 0.0917 }
+fit = "stretch"
+z = 88
+
+[[view.lista.systems.el]]
+id = "e-console"
+rect = { h = 0.4, w = 0.42, x = 0.75, y = 0.335 }
+anchor = "center"
+fit = "contain"
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+
+[[view.lista.systems.el]]
+id = "l-faixa-logo"
+kind = "rect"
+rect = { h = 0.1, w = 0.4688, x = 0.5156, y = 0.5625 }
+fill = "$placaNome"
+z = 190
+
+[[view.lista.systems.el]]
+id = "l-logo"
+kind = "image"
+src = "_inc/sistemas/${vLogoDir}/${system}.png"
+rect = { h = 0.0833, w = 0.4, x = 0.75, y = 0.6125 }
+anchor = "center"
+fit = "contain"
+fallback_text = { text = "${system.name}", size = 0.045, align = "center" }
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+
+[[view.lista.systems.el]]
+id = "e-info-sistema"
+src = "_inc/sistemas/info-centro/${system}.png"
+rect = { h = 0.0417, w = 0.4375, x = 0.75, y = 0.6792 }
+anchor = "center"
+fit = "contain"
+align = "center"
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+
+[[view.lista.systems.el]]
+id = "l-fio"
+kind = "rect"
+rect = { h = 0.0021, w = 0.4, x = 0.55, y = 0.7292 }
+fill = "$divisor"
+z = 200
+
+[[view.lista.systems.el]]
+id = "systeminfo"
+rect = { h = 0.0458, w = 0.42, x = 0.54, y = 0.7458 }
+size = 0.032
+align = "center"
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+
+[view.lista.games]
+remove = ["md-image", "md-video", "md-lastplayed", "md-developer", "md-publisher", "md-description", "md-marquee",
+  "e-midia-painel", "e-midia-borda", "e-midia-filete", "e-tela", "e-tv", "e-rot-ult", "md-playcount", "e-rot-dev",
+  "e-rot-edit", "e-rot-vezes", "e-fio-desc", "e-veu-shot", "e-rot-gen"]
+
+[[view.lista.games.el]]
+id = "e-lista-painel"
+rect = { h = 0.8208, w = 0.5781, x = 0.0156, y = 0.0917 }
+
+[[view.lista.games.el]]
+id = "e-lista-borda"
+rect = { h = 0.8208, w = 0.5781, x = 0.0156, y = 0.0917 }
+
+[[view.lista.games.el]]
+id = "e-lista-filete"
+rect = { h = 0.0063, w = 0.5344, x = 0.0375, y = 0.0917 }
+
+[[view.lista.games.el]]
+id = "gamelist"
+rect = { h = 0.7917, w = 0.5469, x = 0.0313, y = 0.1083 }
+radius = 0.012
+row = 0.0625
+size = 0.027
+
+[[view.lista.games.el]]
+id = "e-ficha-painel"
+src = "_inc/v4/painel-ficha.png"
+rect = { h = 0.8208, w = 0.375, x = 0.6094, y = 0.0917 }
+
+[[view.lista.games.el]]
+id = "e-ficha-borda"
+src = "_inc/v4/painel-ficha-borda.png"
+rect = { h = 0.8208, w = 0.375, x = 0.6094, y = 0.0917 }
+
+[[view.lista.games.el]]
+id = "e-ficha-filete"
+rect = { h = 0.0063, w = 0.3313, x = 0.6313, y = 0.0917 }
+
+[[view.lista.games.el]]
+id = "md-thumbnail"
+rect = { h = 0.45, w = 0.33, x = 0.7969, y = 0.3417 }
+opacity = 1.0
+fit = "contain"
+
+[[view.lista.games.el]]
+id = "md-name"
+rect = { h = 0.0729, w = 0.3344, x = 0.6313, y = 0.5792 }
+size = 0.026
+
+[[view.lista.games.el]]
+id = "md-rating"
+rect = { h = 0.025, w = 0.125, x = 0.6313, y = 0.6625 }
+
+[[view.lista.games.el]]
+id = "md-genre"
+rect = { h = 0.0333, w = 0.3344, x = 0.6313, y = 0.7021 }
+wrap = false
+
+[[view.lista.games.el]]
+id = "e-rot-lanc"
+rect = { h = 0.0333, w = 0.1, x = 0.6313, y = 0.7479 }
+
+[[view.lista.games.el]]
+id = "md-releasedate"
+rect = { h = 0.0333, w = 0.2, x = 0.7656, y = 0.7479 }
+
+[[view.lista.games.el]]
+id = "e-rot-jog"
+rect = { h = 0.0333, w = 0.13, x = 0.6313, y = 0.7896 }
+
+[[view.lista.games.el]]
+id = "md-players"
+rect = { h = 0.0333, w = 0.2, x = 0.7656, y = 0.7896 }
+
+# Detalhes da Lista: a descrição no lugar da lista; capa e ficha continuam à direita.
+[view.lista.details]
+base = "games"
+remove = ["gamelist", "md-description"]
+
+[[view.lista.details.el]]
+id = "d-descricao"
+kind = "text"
+text = "${game.description}"
+rect = { h = 0.6458, w = 0.5344, x = 0.0375, y = 0.1125 }
+color = "$md-name_color"
+font = "$fonteRegular"
+size = 0.026
+wrap = true
+long_text = "scroll"
+z = 200
+
+[[view.lista.details.el]]
+id = "botoes"
+kind = "actions"
+rect = { h = 0.0708, w = 0.5344, x = 0.0375, y = 0.8125 }
+color = "$texto"
+fill = "$placa"
+selected_color = "#FFFFFFFF"
+selected_fill = "$selecao"
+z = 900
+
+# ---------------------------------------------------------------- VITRINE
+[view.vitrine]
+name = { en = "Showcase", pt_BR = "Vitrine", es = "Vitrina", ru = "Витрина" }
+base = "detailed"
+
+[view.vitrine.systems]
+remove = ["e-system-name", "e-barra-titulo", "e-sombra-texto", "e-system-logo", "e-logo-filete", "e-info-icon", "e-console", "e-info-sistema", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco"]
+
+# v21 (modelo do usuário): faixa larga atrás dos consoles com neon e luz passando nas bordas,
+# card do sistema em foco (cores do card da Detalhada: escuro no Midnight, cor do sistema no Midday),
+# placa de vidro com "\\ //" e traços ao lado da contagem.
+[[view.vitrine.systems.el]]
+id = "v-faixa"
+kind = "rect"
+rect = { h = 0.1542, w = 1.0, x = 0.0, y = 0.3729 }
+fill = "$vFaixa"
+z = 30
+
+[[view.vitrine.systems.el]]
+id = "v-faixa-luz-topo"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0167, w = 1.0, x = 0.0, y = 0.3646 }
+fit = "stretch"
+rotate = 180
+z = 34
+
+[[view.vitrine.systems.el]]
+id = "v-faixa-luz-base"
+kind = "image"
+src = "_inc/v4/luz/${system}.png"
+rect = { h = 0.0167, w = 1.0, x = 0.0, y = 0.5188 }
+fit = "stretch"
+z = 34
+
+[[view.vitrine.systems.el]]
+id = "v-faixa-brilho-topo"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0167, w = 0.3125, x = 1.0, y = 0.3646 }
+fit = "stretch"
+rotate = 180
+opacity = "$efeito_op"
+enter = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "left", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 36
+
+[[view.vitrine.systems.el]]
+id = "v-faixa-brilho-base"
+kind = "image"
+src = "_inc/imagens/brilho-varredura.png"
+rect = { h = 0.0167, w = 0.3125, x = 1.0, y = 0.5188 }
+fit = "stretch"
+opacity = "$efeito_op"
+enter = { from = "right", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+select = { from = "right", distance = 1.0, duration = 0.6, ease = "in-out", fade = false }
+z = 36
+
+[[view.vitrine.systems.el]]
+id = "v-cartao"
+kind = "image"
+src = "$vCartao"
+rect = { h = 0.2917, w = 0.2906, x = 0.5, y = 0.45 }
+anchor = "center"
+fit = "stretch"
+z = 150
+
+[[view.vitrine.systems.el]]
+id = "systemcarousel"
+axis = "horizontal"
+visible = 5
+rect = { h = 0.4, w = 1.0, x = 0.0, y = 0.25 }
+valign = "middle"
+item = { color = "$texto", font = "$fonteSemi", image = ["_inc/v5/vitrine/${item}.png", "system.image", "system.logo"], size = 0.03, text = "${item.name}", w = 0.13, h = 0.13 }
+spacing = 0.2
+opacity = 0.85
+selected = { opacity = 1.0, scale = 2.0, margins = [0.05, 0.05] }
+loop = true
+
+[[view.vitrine.systems.el]]
+id = "v-placa"
+kind = "frame"
+image = "$vPainel"
+slice = 26
+scale = 0.5
+rect = { h = 0.2417, w = 0.6406, x = 0.1797, y = 0.625 }
+z = 40
+
+[[view.vitrine.systems.el]]
+id = "v-placa-brilho-topo"
+kind = "image"
+src = "_inc/v21/brilho-placa.png"
+rect = { h = 0.0333, w = 0.5, x = 0.25, y = 0.6083 }
+fit = "stretch"
+z = 42
+
+[[view.vitrine.systems.el]]
+id = "v-placa-brilho-base"
+kind = "image"
+src = "_inc/v21/brilho-placa.png"
+rect = { h = 0.0333, w = 0.5, x = 0.25, y = 0.85 }
+fit = "stretch"
+z = 42
+
+[[view.vitrine.systems.el]]
+id = "v-barras-esq"
+kind = "image"
+src = "_inc/v21/barras-esq.png"
+rect = { h = 0.0479, w = 0.0469, x = 0.2016, y = 0.7865 }
+fit = "stretch"
+tint = "$acento"
+z = 200
+
+[[view.vitrine.systems.el]]
+id = "v-barras-dir"
+kind = "image"
+src = "_inc/v21/barras-dir.png"
+rect = { h = 0.0479, w = 0.0469, x = 0.7516, y = 0.7865 }
+fit = "stretch"
+tint = "$acento"
+z = 200
+
+[[view.vitrine.systems.el]]
+id = "v-traco-esq"
+kind = "rect"
+rect = { h = 0.0042, w = 0.0703, x = 0.262, y = 0.8083 }
+fill = "$acento"
+z = 200
+
+[[view.vitrine.systems.el]]
+id = "v-traco-dir"
+kind = "rect"
+rect = { h = 0.0042, w = 0.0703, x = 0.668, y = 0.8083 }
+fill = "$acento"
+z = 200
+
+[[view.vitrine.systems.el]]
+id = "v-logo"
+kind = "image"
+src = "_inc/sistemas/${vLogoDir}/${system}.png"
+rect = { h = 0.0833, w = 0.5, x = 0.5, y = 0.6833 }
+anchor = "center"
+fit = "contain"
+fallback_text = { text = "${system.name}", size = 0.045, align = "center" }
+z = 200
+
+[[view.vitrine.systems.el]]
+id = "v-info"
+kind = "text"
+text = "${system.maker} · ${system.year}"
+rect = { h = 0.0333, w = 0.56, x = 0.22, y = 0.7417 }
+align = "center"
+color = "$infoSistema"
+font = "$fonteMedia"
+size = 0.024
+when = { has = "system.maker" }
+z = 200
+opacity = "$vComAno"
+
+[[view.vitrine.systems.el]]
+id = "v-info-semano"
+kind = "text"
+text = "${system.maker}"
+rect = { h = 0.0333, w = 0.56, x = 0.22, y = 0.7417 }
+align = "center"
+color = "$infoSistema"
+font = "$fonteMedia"
+size = 0.024
+when = { has = "system.maker" }
+z = 200
+opacity = "$vSemAno"
+
+[[view.vitrine.systems.el]]
+id = "systeminfo"
+rect = { h = 0.0375, w = 0.33, x = 0.335, y = 0.7917 }
+color = "$texto"
+align = "center"
+size = 0.026
+enter = { duration = 0.05 }
+select = { duration = 0.05 }
+z = 200
+
+[view.vitrine.games]
+remove = ["md-video", "md-lastplayed", "md-developer", "md-publisher", "md-description", "md-marquee",
+  "e-midia-painel", "e-midia-borda", "e-midia-filete", "e-tela", "e-tv", "e-rot-ult", "md-playcount", "e-rot-dev",
+  "e-rot-edit", "e-rot-vezes", "e-fio-desc", "e-rot-gen"]
+
+# o screenshot sempre em tela cheia aqui (a opção "Fundo dos jogos: Arte do sistema" vale só na Detalhada)
+[[view.vitrine.games.el]]
+id = "md-image"
+rect = { h = 1.0, w = 1.0, x = 0.5, y = 0.5 }
+z = 8
+
+[[view.vitrine.games.el]]
+id = "e-lista-painel"
+rect = { h = 0.8208, w = 0.4688, x = 0.0156, y = 0.0917 }
+
+[[view.vitrine.games.el]]
+id = "e-lista-borda"
+rect = { h = 0.8208, w = 0.4688, x = 0.0156, y = 0.0917 }
+
+[[view.vitrine.games.el]]
+id = "e-lista-filete"
+rect = { h = 0.0063, w = 0.425, x = 0.0375, y = 0.0917 }
+
+[[view.vitrine.games.el]]
+id = "gamelist"
+rect = { h = 0.7917, w = 0.4375, x = 0.0313, y = 0.1083 }
+radius = 0.012
+row = 0.0625
+size = 0.026
+
+[[view.vitrine.games.el]]
+id = "e-ficha-painel"
+src = "_inc/v4/painel-midia.png"
+rect = { h = 0.8208, w = 0.4844, x = 0.5, y = 0.0917 }
+
+[[view.vitrine.games.el]]
+id = "e-ficha-borda"
+src = "_inc/v4/painel-midia-borda.png"
+rect = { h = 0.8208, w = 0.4844, x = 0.5, y = 0.0917 }
+
+[[view.vitrine.games.el]]
+id = "e-ficha-filete"
+rect = { h = 0.0063, w = 0.4406, x = 0.5219, y = 0.0917 }
+
+[[view.vitrine.games.el]]
+id = "md-thumbnail"
+rect = { h = 0.5, w = 0.44, x = 0.7422, y = 0.3625 }
+opacity = 1.0
+fit = "contain"
+
+[[view.vitrine.games.el]]
+id = "md-name"
+rect = { h = 0.0729, w = 0.4406, x = 0.5219, y = 0.6292 }
+size = 0.027
+
+[[view.vitrine.games.el]]
+id = "md-rating"
+rect = { h = 0.025, w = 0.125, x = 0.5219, y = 0.7125 }
+
+[[view.vitrine.games.el]]
+id = "md-genre"
+rect = { h = 0.0333, w = 0.27, x = 0.6719, y = 0.7083 }
+wrap = false
+
+[[view.vitrine.games.el]]
+id = "e-rot-lanc"
+rect = { h = 0.0333, w = 0.08, x = 0.5219, y = 0.7563 }
+
+[[view.vitrine.games.el]]
+id = "md-releasedate"
+rect = { h = 0.0333, w = 0.1, x = 0.6, y = 0.7563 }
+
+[[view.vitrine.games.el]]
+id = "e-rot-jog"
+rect = { h = 0.0333, w = 0.13, x = 0.7, y = 0.7563 }
+
+[[view.vitrine.games.el]]
+id = "md-players"
+rect = { h = 0.0333, w = 0.14, x = 0.83, y = 0.7563 }
+
+[view.vitrine.details]
+base = "games"
+remove = ["gamelist", "md-description"]
+
+[[view.vitrine.details.el]]
+id = "d-descricao"
+kind = "text"
+text = "${game.description}"
+rect = { h = 0.6458, w = 0.425, x = 0.0375, y = 0.1125 }
+color = "$md-name_color"
+font = "$fonteRegular"
+size = 0.026
+wrap = true
+long_text = "scroll"
+z = 200
+
+[[view.vitrine.details.el]]
+id = "botoes"
+kind = "actions"
+rect = { h = 0.0708, w = 0.425, x = 0.0375, y = 0.8125 }
+color = "$texto"
+fill = "$placa"
+selected_color = "#FFFFFFFF"
+selected_fill = "$selecao"
+z = 900
