@@ -1,4 +1,4 @@
-# Créditos / Credits — Midnight Station 1.0.1
+# Créditos / Credits — Midnight Station 1.0.2
 
 Tema para o **archr-launcher** (ArchR), feito por **0xMarduk**. Licença do tema: **CC BY-SA 4.0** (texto completo em `LICENSE`).
 Theme for the **archr-launcher** (ArchR), by **0xMarduk**. Theme license: **CC BY-SA 4.0** (full text in `LICENSE`).

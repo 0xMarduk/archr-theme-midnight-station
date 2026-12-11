@@ -310,7 +310,7 @@ name = { en = "Detailed + List", pt_BR = "Detalhada + Lista", es = "Detallada + 
 base = "lista"
 
 [view.mix-detailed-lista.systems]
-remove = ["help", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "e-info-sistema", "systeminfo", "e-console", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "l-lista-painel", "l-lista-borda", "l-lista-filete", "systemlist", "l-ficha-painel", "l-ficha-borda", "l-ficha-filete", "l-fio", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco"]
+remove = ["help", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "e-info-sistema", "systeminfo", "e-console", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "l-lista-painel", "l-lista-borda", "l-lista-filete", "systemlist", "l-ficha-painel", "l-ficha-borda", "l-ficha-filete", "l-fio", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco", "l-faixa-logo", "l-logo"]
 
 [[view.mix-detailed-lista.systems.el]]
 id = "s-help"
@@ -614,7 +614,7 @@ name = { en = "Detailed + Showcase", pt_BR = "Detalhada + Vitrine", es = "Detall
 base = "vitrine"
 
 [view.mix-detailed-vitrine.systems]
-remove = ["help", "systemcarousel", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "systeminfo", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "v-faixa", "v-faixa-luz-topo", "v-faixa-luz-base", "v-faixa-brilho-topo", "v-faixa-brilho-base", "v-cartao", "v-placa", "v-placa-brilho-topo", "v-placa-brilho-base", "v-barras-esq", "v-barras-dir", "v-traco-esq", "v-traco-dir", "v-info", "v-info-semano"]
+remove = ["help", "systemcarousel", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "systeminfo", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "v-faixa", "v-faixa-luz-topo", "v-faixa-luz-base", "v-faixa-brilho-topo", "v-faixa-brilho-base", "v-cartao", "v-placa", "v-placa-brilho-topo", "v-placa-brilho-base", "v-barras-esq", "v-barras-dir", "v-traco-esq", "v-traco-dir", "v-info", "v-info-semano", "v-logo"]
 
 [[view.mix-detailed-vitrine.systems.el]]
 id = "s-help"
@@ -1222,7 +1222,7 @@ name = { en = "Grid + List", pt_BR = "Grade + Lista", es = "Cuadrícula + Lista"
 base = "lista"
 
 [view.mix-grid-lista.systems]
-remove = ["help", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "e-info-sistema", "systeminfo", "e-console", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "l-lista-painel", "l-lista-borda", "l-lista-filete", "systemlist", "l-ficha-painel", "l-ficha-borda", "l-ficha-filete", "l-fio", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco"]
+remove = ["help", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "e-info-sistema", "systeminfo", "e-console", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "l-lista-painel", "l-lista-borda", "l-lista-filete", "systemlist", "l-ficha-painel", "l-ficha-borda", "l-ficha-filete", "l-fio", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco", "l-faixa-logo", "l-logo"]
 
 [[view.mix-grid-lista.systems.el]]
 id = "s-help"
@@ -1526,7 +1526,7 @@ name = { en = "Grid + Showcase", pt_BR = "Grade + Vitrine", es = "Cuadrícula + 
 base = "vitrine"
 
 [view.mix-grid-vitrine.systems]
-remove = ["help", "systemcarousel", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "systeminfo", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "v-faixa", "v-faixa-luz-topo", "v-faixa-luz-base", "v-faixa-brilho-topo", "v-faixa-brilho-base", "v-cartao", "v-placa", "v-placa-brilho-topo", "v-placa-brilho-base", "v-barras-esq", "v-barras-dir", "v-traco-esq", "v-traco-dir", "v-info", "v-info-semano"]
+remove = ["help", "systemcarousel", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "systeminfo", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "v-faixa", "v-faixa-luz-topo", "v-faixa-luz-base", "v-faixa-brilho-topo", "v-faixa-brilho-base", "v-cartao", "v-placa", "v-placa-brilho-topo", "v-placa-brilho-base", "v-barras-esq", "v-barras-dir", "v-traco-esq", "v-traco-dir", "v-info", "v-info-semano", "v-logo"]
 
 [[view.mix-grid-vitrine.systems.el]]
 id = "s-help"
@@ -2366,7 +2366,7 @@ name = { en = "List + Showcase", pt_BR = "Lista + Vitrine", es = "Lista + Vitrin
 base = "vitrine"
 
 [view.mix-lista-vitrine.systems]
-remove = ["help", "systemcarousel", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "systeminfo", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "v-faixa", "v-faixa-luz-topo", "v-faixa-luz-base", "v-faixa-brilho-topo", "v-faixa-brilho-base", "v-cartao", "v-placa", "v-placa-brilho-topo", "v-placa-brilho-base", "v-barras-esq", "v-barras-dir", "v-traco-esq", "v-traco-dir", "v-info", "v-info-semano"]
+remove = ["help", "systemcarousel", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "systeminfo", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "v-faixa", "v-faixa-luz-topo", "v-faixa-luz-base", "v-faixa-brilho-topo", "v-faixa-brilho-base", "v-cartao", "v-placa", "v-placa-brilho-topo", "v-placa-brilho-base", "v-barras-esq", "v-barras-dir", "v-traco-esq", "v-traco-dir", "v-info", "v-info-semano", "v-logo"]
 
 [[view.mix-lista-vitrine.systems.el]]
 id = "s-help"
@@ -3272,7 +3272,7 @@ name = { en = "Showcase + List", pt_BR = "Vitrine + Lista", es = "Vitrina + List
 base = "lista"
 
 [view.mix-vitrine-lista.systems]
-remove = ["help", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "e-info-sistema", "systeminfo", "e-console", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "l-lista-painel", "l-lista-borda", "l-lista-filete", "systemlist", "l-ficha-painel", "l-ficha-borda", "l-ficha-filete", "l-fio", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco"]
+remove = ["help", "bg-image", "e-fundo", "e-veu", "e-aba-icone", "tab-system", "e-aba-luz", "e-system-name", "e-info-sistema", "systeminfo", "e-console", "e-faixa", "e-topo-faixa", "e-topo-luz", "e-topo-brilho", "e-faixa-brilho", "e-faixa-luz", "e-scan", "status", "l-lista-painel", "l-lista-borda", "l-lista-filete", "systemlist", "l-ficha-painel", "l-ficha-borda", "l-ficha-filete", "l-fio", "e-faixa-sis", "e-faixa-sis-fio", "e-posicao", "e-placa-nome", "e-vidro-foco", "l-faixa-logo", "l-logo"]
 
 [[view.mix-vitrine-lista.systems.el]]
 id = "s-help"
