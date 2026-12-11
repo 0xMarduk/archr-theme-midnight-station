@@ -1,22 +1,36 @@
-# Midnight Station
-
 <p align="center">
-  <img src="preview.png" alt="Midnight Station — tela de sistemas / systems screen" width="640">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="_inc/logo/readme-claro.png">
+    <img src="_inc/logo/readme-escuro.png" alt="Midnight Station" width="320">
+  </picture>
 </p>
 
 <p align="center">
   <b>Tema neon para o archr-launcher (ArchR), feito para o R36S (640×480).</b><br>
-  <i>Neon theme for the archr-launcher (ArchR), made for the R36S (640×480).</i><br><br>
-  Versão / Version <b>1.0.1</b> · Licença / License <b>CC BY-SA 4.0</b> · archr-launcher <b>0.7.1+</b>
+  <i>Neon theme for the archr-launcher (ArchR), made for the R36S (640×480).</i>
 </p>
 
-<table>
-  <tr>
-    <td align="center"><img src="screenshots/1.png" alt="Detalhes do jogo / Game details" width="300"><br><sub>Detalhes do jogo / Game details</sub></td>
-    <td align="center"><img src="screenshots/2.png" alt="Vitrine de sistemas / Systems showcase" width="300"><br><sub>Vitrine / Showcase</sub></td>
-    <td align="center"><img src="screenshots/3.png" alt="Paleta Midday / Midday palette" width="300"><br><sub>Paleta Midday (clara) / Midday palette (light)</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <b>Versão / Version</b> 1.0.1 &nbsp;·&nbsp; <b>Licença / License</b> CC&nbsp;BY-SA&nbsp;4.0 &nbsp;·&nbsp; <b>archr-launcher</b> 0.7.1+
+</p>
+
+<p align="center">
+  <a href="#-português">Português</a> &nbsp;·&nbsp; <a href="#-english">English</a>
+</p>
+
+<p align="center">
+  <img src="preview.png" alt="Tela de sistemas / Systems screen" width="640">
+</p>
+
+<p align="center">
+  <img src="screenshots/1.png" alt="Detalhes do jogo / Game details" width="32%">
+  <img src="screenshots/2.png" alt="Vitrine / Showcase" width="32%">
+  <img src="screenshots/3.png" alt="Paleta Midday / Midday palette" width="32%">
+</p>
+
+<p align="center">
+  <sub>Detalhes do jogo / Game details &nbsp;·&nbsp; Vitrine / Showcase &nbsp;·&nbsp; Paleta Midday (clara) / Midday palette (light)</sub>
+</p>
 
 ---
 
