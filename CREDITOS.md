@@ -1,4 +1,4 @@
-# Créditos / Credits — Midnight Station 1.0.3
+# Créditos / Credits — Midnight Station 1.0.4
 
 Tema para o **archr-launcher** (ArchR), feito por **0xMarduk**. Licença do tema: **CC BY-SA 4.0** (texto completo em `LICENSE`).
 Theme for the **archr-launcher** (ArchR), by **0xMarduk**. Theme license: **CC BY-SA 4.0** (full text in `LICENSE`).
@@ -124,11 +124,11 @@ Apelidos de sistema (ex.: `turbografx`) usam a foto do sistema principal.
 
 ### Imagens próprias (sistemas sem foto do Commons e apps)
 Arte do autor (0xMarduk), sem foto de terceiros:
-- Geradas com IA no ChatGPT: `colecovision`, `odyssey2`, `supergrafx`, `fbn`, `fbneo`, `mame`, `doom`/`idtech`, `openbor`, `pico-8`, `ports`, `modules` (Módulos: foto e fundo).
+- Geradas com IA no ChatGPT: `colecovision`, `odyssey2`, `supergrafx`, `fbn`, `fbneo`, `mame`, `doom`/`idtech`, `openbor`, `pico-8`, `ports`, `modules` (Módulos: foto e fundo), `itchio` (Itch.io: ícone, nome e fundo, desenhados a partir do logo do itch.io).
 - Geradas com IA no Meta Muse: `zmachine`, `music`, `mplayer`.
 - Ícones recortados dos logos do tema (feitos com ChatGPT): `easyrpg`, `vircon32`, `wasm4`, `tic-80`, `scummvm`, `moonlight`, `capturas`, `lastplayed`/`recent`, `options`/`retropie`/`setup`/`tools`.
 - Desenhos próprios: `chip-8`, `favorites`; `cps1`, `cps2`, `cps3` com marcas da Capcom.
-Personagens, logos e marcas que aparecem nessas imagens pertencem aos donos.
+Personagens, logos e marcas que aparecem nessas imagens pertencem aos donos. itch.io é marca da itch corp; o módulo Itch.io do ArchR não é oficial nem tem vínculo com o itch.io.
 
 ### Logos dos sistemas (`_inc/sistemas/logos`, `logos-claro`)
 Logos redesenhados para este tema. Nomes e marcas pertencem aos donos e aparecem só para identificar cada sistema.
@@ -158,7 +158,7 @@ Oxygen (Vernon Adams). Exo 2 e Fredoka foram fixadas em pesos 400/500/600 com fo
 - Third-party material (Commons photos, logo pieces, fonts) keeps its own license, listed below.
 - Console photos: Wikimedia Commons (table above: license, author, link), cut out, resized and shaded; each adapted photo keeps
   its own license. Images marked "gerada por IA" were AI-generated (Meta Muse or ElevenLabs Seedream) as original art.
-- Images for systems without a Commons photo and for apps: the author's own art, AI-generated with ChatGPT or Meta Muse, or cut from the theme's logos (list in the PT-BR section); characters and trademarks belong to their owners.
+- Images for systems without a Commons photo and for apps: the author's own art, AI-generated with ChatGPT or Meta Muse, or cut from the theme's logos (list in the PT-BR section); characters and trademarks belong to their owners. itch.io is a trademark of itch corp; ArchR's Itch.io module is unofficial.
 - System logos: redrawn for this theme; names and trademarks belong to their owners and are used only to identify each system.
   Pieces used: EasyRPG (CC BY-SA 4.0), Vircon32 (CC BY 4.0), WASM-4 (ISC), ScummVM (GPL-3.0), Commodore "C=" (CC BY-SA 4.0, Alien426).
 - Interface sounds and the 2 music tracks: generated with ElevenLabs (Creator plan); keep the "Eleven Music" credit.
