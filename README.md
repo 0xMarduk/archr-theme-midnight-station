@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <b>Tema escuro com neon para o archr-launcher (ArchR), feito para o R36S (640×480).</b><br>
-  <i>Dark neon theme for the archr-launcher (ArchR), made for the R36S (640×480).</i><br><br>
+  <b>Tema neon para o archr-launcher (ArchR), feito para o R36S (640×480).</b><br>
+  <i>Neon theme for the archr-launcher (ArchR), made for the R36S (640×480).</i><br><br>
   Versão / Version <b>1.0.1</b> · Licença / License <b>CC BY-SA 4.0</b> · archr-launcher <b>0.7.1+</b>
 </p>
 
