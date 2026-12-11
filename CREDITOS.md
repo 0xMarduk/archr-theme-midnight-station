@@ -1,4 +1,4 @@
-# Créditos / Credits — Midnight Station 1.0.0
+# Créditos / Credits — Midnight Station 1.0.1
 
 Tema para o **archr-launcher** (ArchR), feito por **0xMarduk**. Licença do tema: **CC BY-SA 4.0** (texto completo em `LICENSE`).
 Theme for the **archr-launcher** (ArchR), by **0xMarduk**. Theme license: **CC BY-SA 4.0** (full text in `LICENSE`).
@@ -8,7 +8,7 @@ Theme for the **archr-launcher** (ArchR), by **0xMarduk**. Theme license: **CC B
 ### Origem
 - Tema criado por 0xMarduk. A primeira versão para o archr-launcher foi convertida com o `archr-es2theme` a partir do
   tema de EmulationStation **es-theme-midnight-station**, do mesmo autor, e depois reescrita à mão.
-- Materiais de terceiros (fotos do Commons, peças de logos, ícone do Moonlight, fontes) **mantêm a própria licença**,
+- Materiais de terceiros (fotos do Commons, peças de logos, fontes) **mantêm a própria licença**,
   indicada abaixo; a CC BY-SA 4.0 cobre o resto do tema.
 
 ### Fotos de console (`_inc/v5/consoles` e cartões dos sistemas)
@@ -148,7 +148,6 @@ Poppins (Indian Type Foundry), Exo 2 (Natanael Gama), Fredoka (Milena Brandão),
 Oxygen (Vernon Adams). Exo 2 e Fredoka foram fixadas em pesos 400/500/600 com fontTools.
 
 ### Outros
-- Ícone do Moonlight: o do tema padrão do archr-launcher (GPL-2.0).
 - Fundos dos sistemas: gerados por IA com personagens de jogos (fan art). Personagens e marcas pertencem aos donos.
 - Projeto de fã, sem vínculo com Sony, Nintendo, Sega, Microsoft ou outras marcas citadas.
 
@@ -156,7 +155,7 @@ Oxygen (Vernon Adams). Exo 2 e Fredoka foram fixadas em pesos 400/500/600 com fo
 
 - Theme by 0xMarduk, licensed CC BY-SA 4.0. The first archr-launcher version was converted with `archr-es2theme` from the
   author's own EmulationStation theme **es-theme-midnight-station**, then rewritten by hand.
-- Third-party material (Commons photos, logo pieces, Moonlight icon, fonts) keeps its own license, listed below.
+- Third-party material (Commons photos, logo pieces, fonts) keeps its own license, listed below.
 - Console photos: Wikimedia Commons (table above: license, author, link), cut out, resized and shaded; each adapted photo keeps
   its own license. Images marked "gerada por IA" were AI-generated (Meta Muse or ElevenLabs Seedream) as original art.
 - Images for systems without a Commons photo and for apps: the author's own art, AI-generated with ChatGPT or Meta Muse, or cut from the theme's logos (list in the PT-BR section); characters and trademarks belong to their owners.
@@ -164,7 +163,6 @@ Oxygen (Vernon Adams). Exo 2 e Fredoka foram fixadas em pesos 400/500/600 com fo
   Pieces used: EasyRPG (CC BY-SA 4.0), Vircon32 (CC BY 4.0), WASM-4 (ISC), ScummVM (GPL-3.0), Commodore "C=" (CC BY-SA 4.0, Alien426).
 - Interface sounds and the 2 music tracks: generated with ElevenLabs (Creator plan); keep the "Eleven Music" credit.
 - Fonts: SIL OFL 1.1 (Poppins, Exo 2, Fredoka, Barlow Condensed, Oxygen).
-- Moonlight icon: from the archr-launcher default theme (GPL-2.0).
 - System backgrounds: AI-generated fan art with game characters; characters and trademarks belong to their owners.
 - Fan project, not affiliated with any brand mentioned.
 
