@@ -1,4 +1,4 @@
-# Créditos / Credits — Midnight Station 1.0.1
+# Créditos / Credits — Midnight Station 1.0.2
 
 Tema para o **archr-launcher** (ArchR), feito por **0xMarduk**. Licença do tema: **CC BY-SA 4.0** (texto completo em `LICENSE`).
 Theme for the **archr-launcher** (ArchR), by **0xMarduk**. Theme license: **CC BY-SA 4.0** (full text in `LICENSE`).
@@ -124,7 +124,7 @@ Apelidos de sistema (ex.: `turbografx`) usam a foto do sistema principal.
 
 ### Imagens próprias (sistemas sem foto do Commons e apps)
 Arte do autor (0xMarduk), sem foto de terceiros:
-- Geradas com IA no ChatGPT: `colecovision`, `odyssey2`, `supergrafx`, `fbn`, `fbneo`, `mame`, `doom`/`idtech`, `openbor`, `pico-8`, `ports`.
+- Geradas com IA no ChatGPT: `colecovision`, `odyssey2`, `supergrafx`, `fbn`, `fbneo`, `mame`, `doom`/`idtech`, `openbor`, `pico-8`, `ports`, `modules` (Módulos: foto e fundo).
 - Geradas com IA no Meta Muse: `zmachine`, `music`, `mplayer`.
 - Ícones recortados dos logos do tema (feitos com ChatGPT): `easyrpg`, `vircon32`, `wasm4`, `tic-80`, `scummvm`, `moonlight`, `capturas`, `lastplayed`/`recent`, `options`/`retropie`/`setup`/`tools`.
 - Desenhos próprios: `chip-8`, `favorites`; `cps1`, `cps2`, `cps3` com marcas da Capcom.
