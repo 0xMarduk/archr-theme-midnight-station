@@ -344,6 +344,23 @@ fit = "cover"
 z = "$md-image_z"
 
 [[view.detailed.games.el]]
+id = "md-modulo"
+kind = "image"
+src = ["$modSrc", "$modGen"]
+rect = { h = 0.285, w = 0.3438, x = "$e-tela_rect_x", y = 0.1304 }
+fit = "contain"
+z = 120
+
+[[view.detailed.games.el]]
+id = "md-modnome"
+kind = "image"
+src = "$modNome"
+rect = { h = 0.0833, w = "$md-name_rect_w", x = "$md-name_rect_x", y = 0.1104 }
+fit = "contain"
+align = "center"
+z = 200
+
+[[view.detailed.games.el]]
 id = "md-video"
 kind = "video"
 src = "game.video"
@@ -356,6 +373,7 @@ z = 124
 
 [[view.detailed.games.el]]
 id = "md-name"
+opacity = "$modRotOp"
 kind = "text"
 text = "${game.name}"
 rect = { h = "$md-name_rect_h", w = "$md-name_rect_w", x = "$md-name_rect_x", y = "$md-name_rect_y" }
@@ -412,6 +430,7 @@ z = 200
 
 [[view.detailed.games.el]]
 id = "md-playcount"
+opacity = "$modRotOp"
 kind = "text"
 text = "${game.playcount}"
 rect = { h = 0.0333, w = "$e-rot-vezes_rect_w", x = "$e-rot-vezes_rect_x", y = "$md-developer_rect_y" }
@@ -685,6 +704,7 @@ z = 128
 
 [[view.detailed.games.el]]
 id = "e-rot-lanc"
+opacity = "$modRotOp"
 kind = "text"
 text = "Ano"
 rect = { h = "$e-rot-lanc_rect_h", w = "$e-rot-lanc_rect_w", x = "$e-rot-lanc_rect_x", y = "$e-rot-lanc_rect_y" }
@@ -695,6 +715,7 @@ z = 200
 
 [[view.detailed.games.el]]
 id = "e-rot-jog"
+opacity = "$modRotOp"
 kind = "text"
 text = "Jogadores"
 rect = { h = "$e-rot-lanc_rect_h", w = "$e-rot-jog_rect_w", x = "$e-rot-jog_rect_x", y = "$e-rot-jog_rect_y" }
@@ -705,6 +726,7 @@ z = 200
 
 [[view.detailed.games.el]]
 id = "e-rot-ult"
+opacity = "$modRotOp"
 kind = "text"
 text = "Última vez"
 rect = { h = "$e-rot-lanc_rect_h", w = "$e-rot-ult_rect_w", x = "$e-rot-ult_rect_x", y = "$e-rot-ult_rect_y" }
@@ -715,6 +737,7 @@ z = 200
 
 [[view.detailed.games.el]]
 id = "e-rot-dev"
+opacity = "$modRotOp"
 kind = "text"
 text = "Desenvolvedor"
 rect = { h = 0.0271, w = "$md-developer_rect_w", x = "$md-developer_rect_x", y = "$e-rot-dev_rect_y" }
@@ -725,6 +748,7 @@ z = 200
 
 [[view.detailed.games.el]]
 id = "e-rot-edit"
+opacity = "$modRotOp"
 kind = "text"
 text = "Editora"
 rect = { h = 0.0271, w = "$md-developer_rect_w", x = "$md-publisher_rect_x", y = "$e-rot-dev_rect_y" }
@@ -735,6 +759,7 @@ z = 200
 
 [[view.detailed.games.el]]
 id = "e-rot-vezes"
+opacity = "$modRotOp"
 kind = "text"
 text = "Partidas"
 rect = { h = 0.0271, w = "$e-rot-vezes_rect_w", x = "$e-rot-vezes_rect_x", y = "$e-rot-dev_rect_y" }

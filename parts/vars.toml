@@ -1,5 +1,10 @@
 # Variáveis: o que muda com o formato da tela e com as opções.
 [vars]
+# 1.0.4: linha Módulos (imagem e nome por módulo; ${item} = id do módulo)
+modSrc = "_inc/modulos/_nenhum.png"
+modGen = "_inc/modulos/_nenhum.png"
+modNome = "_inc/modulos/_nenhum.png"
+modRotOp = 1.0
 logoTopo = "_inc/logo/topo-escuro.png"
 musica = "music/00-as-duas-em-sequencia.ogg"
 help_badge = "#FFFFFFFF"
@@ -145,3 +150,10 @@ md-rating_rect_w_2 = 0.156
 [system.arcade.vars]
 vComAno = 0
 vSemAno = 1
+
+# 1.0.4: linha Módulos
+[system.modules.vars]
+modSrc = "_inc/modulos/${item}.png"
+modGen = "_inc/modulos/_generico.png"
+modNome = "_inc/modulos/nomes/${item}.png"
+modRotOp = 0.0

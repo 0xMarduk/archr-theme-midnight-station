@@ -179,7 +179,20 @@ opacity = 1.0
 fit = "contain"
 
 [[view.lista.games.el]]
+id = "md-modulo"
+rect = { h = 0.45, w = 0.33, x = 0.7969, y = 0.3417 }
+anchor = "center"
+z = 141
+
+[[view.lista.games.el]]
+id = "md-modnome"
+rect = { h = 0.1042, w = 0.3344, x = 0.6313, y = 0.5792 }
+fit = "contain"
+align = "center"
+
+[[view.lista.games.el]]
 id = "md-name"
+opacity = "$modRotOp"
 rect = { h = 0.0729, w = 0.3344, x = 0.6313, y = 0.5792 }
 size = 0.026
 
@@ -468,7 +481,20 @@ opacity = 1.0
 fit = "contain"
 
 [[view.vitrine.games.el]]
+id = "md-modulo"
+rect = { h = 0.5, w = 0.44, x = 0.7422, y = 0.3625 }
+anchor = "center"
+z = 141
+
+[[view.vitrine.games.el]]
+id = "md-modnome"
+rect = { h = 0.1042, w = 0.4406, x = 0.5219, y = 0.6292 }
+fit = "contain"
+align = "center"
+
+[[view.vitrine.games.el]]
 id = "md-name"
+opacity = "$modRotOp"
 rect = { h = 0.0729, w = 0.4406, x = 0.5219, y = 0.6292 }
 size = 0.027
 
