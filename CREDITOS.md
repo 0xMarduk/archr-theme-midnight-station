@@ -125,6 +125,7 @@ Apelidos de sistema (ex.: `turbografx`) usam a foto do sistema principal.
 ### Imagens próprias (sistemas sem foto do Commons e apps)
 Arte do autor (0xMarduk), sem foto de terceiros:
 - Geradas com IA no ChatGPT: `colecovision`, `odyssey2`, `supergrafx`, `fbn`, `fbneo`, `mame`, `doom`/`idtech`, `openbor`, `pico-8`, `ports`, `modules` (Módulos: foto e fundo), `itchio` (Itch.io: ícone, nome e fundo, desenhados a partir do logo do itch.io).
+- Imagens dos módulos da linha Módulos (`_inc/modulos/`: Ajuste automático de CPU, Bateria detalhada, Desempenho e chip, Perfil de CPU e a imagem genérica): geradas com IA no ChatGPT; os nomes em metal foram feitos por código com a fonte Exo 2 (OFL).
 - Geradas com IA no Meta Muse: `zmachine`, `music`, `mplayer`.
 - Ícones recortados dos logos do tema (feitos com ChatGPT): `easyrpg`, `vircon32`, `wasm4`, `tic-80`, `scummvm`, `moonlight`, `capturas`, `lastplayed`/`recent`, `options`/`retropie`/`setup`/`tools`.
 - Desenhos próprios: `chip-8`, `favorites`; `cps1`, `cps2`, `cps3` com marcas da Capcom.
