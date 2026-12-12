@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>Versão / Version</b> 1.0.4 &nbsp;·&nbsp; <b>Licença / License</b> CC&nbsp;BY-SA&nbsp;4.0 &nbsp;·&nbsp; <b>archr-launcher</b> 0.7.1+
+  <b>Versão / Version</b> 1.0.5 &nbsp;·&nbsp; <b>Licença / License</b> CC&nbsp;BY-SA&nbsp;4.0 &nbsp;·&nbsp; <b>archr-launcher</b> 0.7.1+
 </p>
 
 <p align="center">
