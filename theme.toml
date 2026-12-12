@@ -4,7 +4,7 @@ name = "Midnight Station"
 default_view = "detailed"
 description = { en = "Neon theme for the R36S: console photos, redrawn logos, original music and sounds, 4 views and 12 options.", pt_BR = "Tema neon para o R36S: fotos de consoles, logos refeitos, músicas e sons próprios, 4 visualizações e 12 opções.", es = "Tema neón para la R36S: fotos de consolas, logos rehechos, música y sonidos propios, 4 vistas y 12 opciones.", ru = "Неоновая тема для R36S: фото консолей, новые логотипы, своя музыка и звуки, 4 вида и 12 настроек." }
 author = "0xMarduk"
-version = "1.0.5"
+version = "1.0.6"
 min_launcher = "0.7.1"
 license = "CC BY-SA 4.0"
 # v24.1: vidro do painel atrás do cartão em foco (item 4)

@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>Versão / Version</b> 1.0.5 &nbsp;·&nbsp; <b>Licença / License</b> CC&nbsp;BY-SA&nbsp;4.0 &nbsp;·&nbsp; <b>archr-launcher</b> 0.7.1+
+  <b>Versão / Version</b> 1.0.6 &nbsp;·&nbsp; <b>Licença / License</b> CC&nbsp;BY-SA&nbsp;4.0 &nbsp;·&nbsp; <b>archr-launcher</b> 0.7.1+
 </p>
 
 <p align="center">
@@ -23,13 +23,21 @@
 </p>
 
 <p align="center">
-  <img src="screenshots/1.png" alt="Detalhes do jogo / Game details" width="32%">
-  <img src="screenshots/2.png" alt="Vitrine / Showcase" width="32%">
-  <img src="screenshots/3.png" alt="Paleta Midday / Midday palette" width="32%">
+  <img src="screenshots/1.png" alt="Detalhes do jogo / Game details" width="49%">
+  <img src="screenshots/2.png" alt="Vitrine / Showcase" width="49%">
 </p>
 
 <p align="center">
-  <sub>Detalhes do jogo / Game details &nbsp;·&nbsp; Vitrine / Showcase &nbsp;·&nbsp; Paleta Midday (clara) / Midday palette (light)</sub>
+  <sub>Detalhes do jogo / Game details &nbsp;·&nbsp; Vitrine / Showcase</sub>
+</p>
+
+<p align="center">
+  <img src="screenshots/3.png" alt="Paleta Midday: sistemas / Midday palette: systems" width="49%">
+  <img src="screenshots/4.png" alt="Paleta Midday: detalhes / Midday palette: game details" width="49%">
+</p>
+
+<p align="center">
+  <sub>Paleta Midday (clara) / Midday palette (light)</sub>
 </p>
 
 ---
