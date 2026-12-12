@@ -355,7 +355,7 @@ z = 120
 id = "md-modnome"
 kind = "image"
 src = "$modNome"
-rect = { h = 0.0833, w = "$md-name_rect_w", x = "$md-name_rect_x", y = 0.1104 }
+rect = { h = "$modNome_rect_h", w = "$modNome_rect_w", x = "$modNome_rect_x", y = "$modNome_rect_y" }
 fit = "contain"
 align = "center"
 z = 200
