@@ -549,7 +549,7 @@ z = 88
 [[view.grid.games.el]]
 id = "e-rot-jog"
 kind = "text"
-text = "Jogadores"
+text = "$modRotJog"
 rect = { h = 0.0417, w = 0.1156, x = 0.6937, y = 0.7562 }
 color = "$textoSuave"
 font = "$fonteRegular"
